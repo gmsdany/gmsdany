@@ -5,45 +5,40 @@
 
 <div align="center">
 
-<img src="assets/boot.svg" width="100%" alt="DANY/OS inicializando" />
-
-<br>
-
-<img src="assets/neofetch.svg" width="100%" alt="ASCII art da Dany e informações do sistema" />
+<img src="assets/boot.svg" width="100%" alt="DANY/OS inicializando: o nome Danielly Gomes aparece em neon — dev fullstack em formação, mas pode chamar de Dany." />
 
 </div>
 
 <br>
-
-<div align="center">
-
-### Hello, World! I'm Dany.
-
-`Computer Science Student` · `Fullstack Developer`
-
-**Curiosity.exe is always running.**
-
-</div>
-
----
 
 ### `01 / whoami`
 
-Oi, eu sou a **Dany** — Danielly Gomes no crachá.
+<div align="center">
 
-Estudo Ciência da Computação na Doctum Caratinga e sou desenvolvedora fullstack em estágio na CWI Software, onde passei pelo Crescer Level 2.
+<img src="assets/neofetch.svg" width="100%" alt="neofetch da Dany: retrato em ASCII ao lado das informações do sistema — Ciência da Computação na Doctum Caratinga, dev fullstack em estágio na CWI Software, Tarumirim, MG." />
 
-Tenho um carinho especial pelo backend, mas gosto de circular pelo stack inteiro: do banco de dados até a tela.
+</div>
 
-Gosto de entender como as coisas funcionam por dentro, transformar ideias em projetos e aprender tecnologias novas.
+<br>
+
+> **Oi, eu sou a Dany** — Danielly Gomes no crachá.
+>
+> Sou estudante de **Ciência da Computação na Doctum Caratinga** e **desenvolvedora fullstack em estágio na CWI Software**, onde passei pelo **Crescer Level 2**. Tenho um carinho especial pelo **backend**, mas gosto de circular pelo stack inteiro: do banco de dados até a tela.
+>
+> Gosto de entender **como as coisas funcionam por dentro**, de transformar ideias em projetos e de aprender tecnologias novas. Ainda estou em formação — e esse é justamente o melhor momento: cada projeto é uma desculpa para aprender algo que eu ainda não sabia.
+>
+> Acredito que evolução em programação vem de **prática, curiosidade e dedicação**. Por isso meu dia a dia roda mais ou menos assim:
 
 ```java
-while (dany.isCurious()) {
-    praticar();
-    construir();
-    aprender();
+while (dany.isCurious()) {           // spoiler: sempre true
+    praticar("projetos com frontend e backend");
+    integrar("bancos de dados com aplicações");
+    refatorar("boas práticas e organização de código");
+    evoluir("técnica e profissionalmente");
 }
 ```
+
+<br>
 
 ### `02 / hello --all`
 
@@ -165,7 +160,20 @@ echo "Hello, World!"
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,python,js,ts,angular,react,html,css,postgres,git&theme=dark" alt="Tecnologias" />
+<table>
+  <tr>
+    <td align="center"><code>~/backend</code></td>
+    <td align="center"><code>~/web</code></td>
+    <td align="center"><code>~/data</code></td>
+    <td align="center"><code>~/tools</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=java,spring,python&theme=dark" height="44" alt="Java, Spring Boot, Python" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=ts,js,angular,react,html,css&theme=dark" height="44" alt="TypeScript, JavaScript, Angular, React, HTML, CSS" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="44" alt="PostgreSQL / SQL" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=git&theme=dark" height="44" alt="Git" /></td>
+  </tr>
+</table>
 
 </div>
 
