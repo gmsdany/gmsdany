@@ -595,48 +595,32 @@ def build_hello() -> None:
     write("hello-world-lab.svg", s.render("\n".join(css)))
 
 
-# ════════════════════════════ 5. PROJETOS (ps aux) ════════════════════════════
+# ════════════════════════════ 5. PROJETOS ════════════════════════════
+# Linhas discretas no mesmo estilo dos cabeçalhos de seção: fundo transparente,
+# nome em rosa, descrição em uma linha e só uma seta de link. Cada linha é um
+# SVG separado para poder ser clicável no README.
 PROJECTS = [
-    ("01", "bot-transporte-escolar", "Bot de Caronas", "Python", "#4B8BBE",
-     ["Bot de WhatsApp em Python para organizar o transporte escolar,",
-      "registrar quem usa o ônibus e facilitar a comunicação com o motorista."]),
-    ("02", "MIA", "MIA · Da Imagem ao Cuidado", "TypeScript · IA", "#3178C6",
-     ["Sistema web de gerenciamento de pacientes e exames de mamografia,",
-      "com integração de inteligência artificial."]),
-    ("03", "dany-pdi", "PDI · Plano de Desenvolvimento Individual", "GitHub Pages", PINK,
-     ["Meu espaço pessoal para acompanhar trajetória, metas,",
-      "estudos e projetos."]),
+    ("01-bot-transporte-escolar", "Bot de Caronas",
+     "bot de WhatsApp em Python que organiza o transporte escolar e a comunicação com o motorista"),
+    ("02-mia", "MIA — Da Imagem ao Cuidado",
+     "sistema web de pacientes e exames de mamografia, com integração de inteligência artificial"),
+    ("03-dany-pdi", "PDI — Plano de Desenvolvimento Individual",
+     "meu espaço pessoal para acompanhar trajetória, metas, estudos e projetos"),
 ]
 
 
 def build_projects() -> None:
-    for i, (pid, proc, title, lang, col, desc) in enumerate(PROJECTS):
-        W, H = 900, 112
-        s = SVG(W, H, f"Projeto: {title}")
-        gid = s.uid("pb")
-        s.defs.append(f'<linearGradient id="{gid}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{PINK}" stop-opacity=".8"/>'
-                      f'<stop offset=".35" stop-color="{BORDER}"/><stop offset="1" stop-color="{BORDER}"/></linearGradient>')
-        s.add(f'<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="12" fill="{PANEL}" stroke="url(#{gid})"/>')
-        s.add(f'<rect x="1" y="1" width="74" height="{H - 2}" rx="11" fill="{PANEL2}"/>')
-        s.add(f'<line x1="75.5" y1="1" x2="75.5" y2="{H - 1}" stroke="{BORDER}"/>')
-        s.add(s.text(38, 50, [("PID", DIMMER)], 10, anchor="middle", weight=700))
-        s.add(s.text(38, 74, [(pid, PINK)], 22, anchor="middle", weight=800))
-        s.add(f'<circle cx="100" cy="34" r="4.5" fill="{MINT}"/>')
-        s.add(f'<circle cx="100" cy="34" r="4.5" fill="none" stroke="{MINT}" class="pulse" style="animation-delay:{i * .6:.1f}s"/>')
-        s.add(s.text(114, 39, [(title, TEXT)], 16, weight=700))
-        for j, d in enumerate(desc):
-            s.add(s.text(100, 66 + j * 20, [(d, DIM)], 12.5))
-        # tag de linguagem + link
-        tag = f" {lang} "
-        tw = len(tag) * CW * 11.5 + 10
-        s.add(f'<rect x="{W - 22 - tw:.1f}" y="21" width="{tw:.1f}" height="22" rx="11" fill="{col}" fill-opacity=".14" stroke="{col}" stroke-opacity=".6"/>')
-        s.add(s.text(W - 22 - tw / 2, 36, [(tag, col)], 11.5, anchor="middle", weight=700))
-        s.add(s.text(W - 24, 88, [(f"~/{proc} ", DIMMER), ("↗", PINK)], 12, anchor="end"))
-        css = """
-.pulse{opacity:0;transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
-@keyframes pulse{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(2.8)}}
-"""
-        write(f"projects/{pid}-{proc.lower()}.svg", s.render(css))
+    mid = "#9C7FA8"  # legível no tema claro e no escuro do GitHub
+    for i, (fname, title, desc) in enumerate(PROJECTS):
+        W, H = 900, 74
+        s = SVG(W, H, f"{title}: {desc}")
+        s.add(s.text(2, 30, [("▸", PINK)], 16, weight=800))
+        s.add(s.text(24, 30, [(title, PINK)], 16.5, weight=700))
+        s.add(s.text(W - 4, 30, [("↗", mid)], 16, anchor="end"))
+        s.add(s.text(24, 54, [(desc, mid)], 13))
+        if i < len(PROJECTS) - 1:
+            s.add(f'<line x1="24" y1="{H - 1.5}" x2="{W}" y2="{H - 1.5}" stroke="{mid}" stroke-opacity=".3" stroke-dasharray="2 5"/>')
+        write(f"projects/{fname}.svg", s.render())
 
 
 # ════════════════════════════ 6. CABEÇALHOS DE SEÇÃO ════════════════════════════
@@ -676,25 +660,6 @@ def build_headers() -> None:
         write(f"sections/{num}.svg", s.render(css))
 
 
-# ════════════════════════════ 7. SHUTDOWN (rodapé) ════════════════════════════
-def build_shutdown() -> None:
-    W, H = 900, 210
-    s = SVG(W, H, "shutdown cancelado: a Dany ainda está aprendendo")
-    window(s, 0, 0, W, H, "dany@os — tty1 — logout")
-    fs = 13.5
-    t = s.typed(26, 66, [("dany@os", PINK2), (":~$ ", DIM), ("sudo shutdown -h now", TEXT)], fs, 0.6, cps=20)
-    t += 0.5
-    s.add(f'<g style="{appear(t)}">' + s.text(26, 94, [("[ WARN ] ", GOLD), ("shutdown cancelado: ainda tem muita coisa para aprender.", TEXT)], fs) + "</g>")
-    s.add(f'<g style="{appear(t + .5)}">' + s.text(26, 118, [("[ INFO ] ", LILAC), ("reiniciando loop: estudar → construir → errar → aprender", TEXT)], fs) + "</g>")
-    s.add(f'<g style="{appear(t + 1)}">' + s.text(26, 142, [("[  ", DIM), ("OK", MINT), ("  ] ", DIM), ("obrigada pela visita ", TEXT), ("♡", PINK)], fs) + "</g>")
-    s.add(f'<g style="{appear(t + 1.5)}">')
-    s.typed(26, 178, [("dany@os", PINK2), (":~$ ", DIM)], fs, t + 1.5, keep_cursor=True)
-    s.add("</g>")
-    s.add(s.text(W - 24, 178, [("∞ ", PINK), ("uptime: sempre aprendendo", DIMMER)], 11.5, anchor="end"))
-    scanlines(s, 1, 35, W - 2, H - 36)
-    write("shutdown.svg", s.render())
-
-
 if __name__ == "__main__":
     print("gerando SVGs:")
     build_boot()
@@ -703,4 +668,3 @@ if __name__ == "__main__":
     build_hello()
     build_projects()
     build_headers()
-    build_shutdown()
