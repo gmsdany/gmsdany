@@ -1,87 +1,85 @@
+```html
 <!--
-   ██████╗  █████╗ ███╗   ██╗██╗   ██╗    ██████╗ ███████╗
-   ██╔══██╗██╔══██╗████╗  ██║╚██╗ ██╔╝   ██╔═══██╗██╔════╝
-   ██║  ██║███████║██╔██╗ ██║ ╚████╔╝    ██║   ██║███████╗
-   ██║  ██║██╔══██║██║╚██╗██║  ╚██╔╝     ██║   ██║╚════██║
-   ██████╔╝██║  ██║██║ ╚████║   ██║      ╚██████╔╝███████║
-   ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═══╝   ╚═╝       ╚═════╝ ╚══════╝
-   oi, curiosa(o)! se você abriu o código-fonte, já é das minhas. 
-   os SVGs animados deste perfil são gerados por scripts/build_svgs.py
+  DANY/OS
+  curiosidade.exe nunca para de executar
 -->
 
 <div align="center">
 
-<img src="assets/boot.svg" width="100%" alt="Terminal DANY/OS inicializando: carrega curiosidade, Java, Spring Boot, web UI, Doctum Caratinga, CWI Software e girlhood.css, e então revela o nome Danielly Gomes — dev fullstack em formação, mas pode chamar de Dany." />
+<img src="assets/boot.svg" width="100%" alt="DANY/OS inicializando" />
+
+<br>
+
+<img src="assets/neofetch.svg" width="100%" alt="ASCII art da Dany e informações do sistema" />
 
 </div>
 
 <br>
-
-<img src="assets/sections/01.svg" width="100%" alt="0x01 · whoami" />
 
 <div align="center">
 
-<img src="assets/neofetch.svg" width="100%" alt="neofetch da Dany: um retrato em ASCII gerado a partir de uma foto minha, ao lado das informações do sistema — Danielly Gomes, Ciência da Computação na Doctum Caratinga, dev fullstack em estágio na CWI Software, de Tarumirim, MG." />
+### Hello, World! I'm Dany.
+
+`Computer Science Student` · `Fullstack Developer`
+
+**Curiosity.exe is always running.**
 
 </div>
 
-<br>
+---
 
-<img src="assets/sections/02.svg" width="100%" alt="0x02 · cat sobre.md" />
+### `01 / whoami`
 
-> **Oi, eu sou a Dany** — Danielly Gomes no crachá.
->
-> Sou estudante de **Ciência da Computação na Doctum Caratinga** e **desenvolvedora fullstack em estágio na CWI Software**, onde passei pelo **Crescer Level 2**. Tenho um carinho especial pelo **backend**, mas gosto de circular pelo stack inteiro: do banco de dados até a tela.
->
-> Gosto de entender **como as coisas funcionam por dentro**, de transformar ideias em projetos e de aprender tecnologias novas. Ainda estou em formação — e esse é justamente o melhor momento: cada projeto é uma desculpa para aprender algo que eu ainda não sabia.
->
-> Acredito que evolução em programação vem de **prática, curiosidade e dedicação**. Por isso meu dia a dia roda mais ou menos assim:
+Oi, eu sou a **Dany** — Danielly Gomes no crachá.
+
+Estudo Ciência da Computação na Doctum Caratinga e sou desenvolvedora fullstack em estágio na CWI Software, onde passei pelo Crescer Level 2.
+
+Tenho um carinho especial pelo backend, mas gosto de circular pelo stack inteiro: do banco de dados até a tela.
+
+Gosto de entender como as coisas funcionam por dentro, transformar ideias em projetos e aprender tecnologias novas.
 
 ```java
-while (dany.isCurious()) {           // spoiler: sempre true
-    praticar("projetos com frontend e backend");
-    integrar("bancos de dados com aplicações");
-    refatorar("boas práticas e organização de código");
-    evoluir("técnica e profissionalmente");
+while (dany.isCurious()) {
+    praticar();
+    construir();
+    aprender();
 }
 ```
 
-
-<img src="assets/sections/04.svg" width="100%" alt="0x03 · hello --all" />
+### `02 / hello --all`
 
 <div align="center">
 
-<img src="assets/hello-world-lab.svg" width="100%" alt="Hello, World! Lab: um editor que digita e executa Hello, World! em Java, JavaScript, Python, C, TypeScript, C++, SQL, Spring Boot, Go, React, C#, Rust, Angular e Bash, um de cada vez, em loop." />
-
+<img src="assets/hello-world-lab.svg" width="100%" alt="Hello World em várias linguagens de programação" />
 
 </div>
 
 <details>
-<summary><b>📂 abrir <code>lab/</code></b> — o código-fonte de cada Hello, World! (copia e roda)</summary>
-
-<br>
+<summary><b>abrir lab/</b> — códigos-fonte</summary>
 
 ```java
-// Hello.java — Java
-public class Hello {
-    public static void main(String[] args) {
-        System.out.println("Hello, World!");
-    }
-}
+// Java
+System.out.println("Hello, World!");
 ```
 
 ```javascript
-// hello.js — JavaScript
+// JavaScript
 console.log("Hello, World!");
 ```
 
 ```python
-# hello.py — Python
+# Python
 print("Hello, World!")
 ```
 
+```typescript
+// TypeScript
+const greeting: string = "Hello, World!";
+console.log(greeting);
+```
+
 ```c
-// hello.c — C
+// C
 #include <stdio.h>
 
 int main(void) {
@@ -90,14 +88,8 @@ int main(void) {
 }
 ```
 
-```typescript
-// hello.ts — TypeScript
-const greeting: string = "Hello, World!";
-console.log(greeting);
-```
-
 ```cpp
-// hello.cpp — C++
+// C++
 #include <iostream>
 
 int main() {
@@ -107,12 +99,12 @@ int main() {
 ```
 
 ```sql
--- hello.sql — SQL
+-- SQL
 SELECT 'Hello, World!' AS greeting;
 ```
 
 ```java
-// HelloController.java — Spring Boot
+// Spring Boot
 @RestController
 public class HelloController {
     @GetMapping("/hello")
@@ -123,7 +115,7 @@ public class HelloController {
 ```
 
 ```go
-// hello.go — Go
+// Go
 package main
 
 import "fmt"
@@ -134,98 +126,77 @@ func main() {
 ```
 
 ```jsx
-// Hello.jsx — React
+// React
 export default function Hello() {
-  return <h1>Hello, World!</h1>;
+    return <h1>Hello, World!</h1>;
 }
 ```
 
 ```csharp
-// Hello.cs — C#
+// C#
 Console.WriteLine("Hello, World!");
 ```
 
 ```rust
-// main.rs — Rust
+// Rust
 fn main() {
     println!("Hello, World!");
 }
 ```
 
 ```typescript
-// hello.component.ts — Angular
+// Angular
 @Component({
-  selector: 'app-hello',
-  template: `<h1>Hello, World!</h1>`
+    selector: 'app-hello',
+    template: `<h1>Hello, World!</h1>`
 })
 export class HelloComponent {}
 ```
 
 ```bash
-#!/usr/bin/env bash
-# hello.sh — Bash
+# Bash
 echo "Hello, World!"
 ```
 
 </details>
 
-<br>
-
-<img src="assets/sections/05.svg" width="100%" alt="0x04 · ls ~/stack" />
+### `03 / stack`
 
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center"><code>~/backend</code></td>
-    <td align="center"><code>~/web</code></td>
-    <td align="center"><code>~/data</code></td>
-    <td align="center"><code>~/tools</code></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=java,spring,python&theme=dark" height="44" alt="Java, Spring Boot, Python" /></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=ts,js,angular,react,html,css&theme=dark" height="44" alt="TypeScript, JavaScript, Angular, React, HTML, CSS" /></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="44" alt="PostgreSQL / SQL" /></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=git&theme=dark" height="44" alt="Git" /></td>
-  </tr>
-</table>
-
+<img src="https://skillicons.dev/icons?i=java,spring,python,js,ts,angular,react,html,css,postgres,git&theme=dark" alt="Tecnologias" />
 
 </div>
 
-<br>
-
-<img src="assets/sections/06.svg" width="100%" alt="0x04 · ps aux | grep dany" />
-
-<a href="https://github.com/gmsdany/bot-transporte-escolar"><img src="assets/projects/01-bot-transporte-escolar.svg" width="100%" alt="PID 01 · Bot de Caronas — bot de WhatsApp em Python para organizar o transporte escolar, registrar quem usa o ônibus e facilitar a comunicação com o motorista." /></a>
-<a href="https://github.com/gmsdany/MIA"><img src="assets/projects/02-mia.svg" width="100%" alt="PID 02 · MIA, Da Imagem ao Cuidado — sistema web de gerenciamento de pacientes e exames de mamografia, com integração de inteligência artificial." /></a>
-<a href="https://gmsdany.github.io/dany-pdi/"><img src="assets/projects/03-dany-pdi.svg" width="100%" alt="PID 03 · PDI, Plano de Desenvolvimento Individual — meu espaço pessoal para acompanhar trajetória, metas, estudos e projetos." /></a>
-
-<br>
+### `04 / projects`
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gmsdany/gmsdany/output/snake-dany-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gmsdany/gmsdany/output/snake-dany-light.svg" />
-  <img src="https://raw.githubusercontent.com/gmsdany/gmsdany/output/snake-dany-dark.svg" width="100%" alt="Cobrinha rosa percorrendo o gráfico de contribuições da Dany." />
-</picture>
+<a href="https://github.com/gmsdany/bot-transporte-escolar">
+<img src="assets/projects/01-bot-transporte-escolar.svg" width="100%" alt="Bot de Caronas" />
+</a>
 
+<a href="https://github.com/gmsdany/MIA">
+<img src="assets/projects/02-mia.svg" width="100%" alt="MIA" />
+</a>
+
+<a href="https://gmsdany.github.io/dany-pdi/">
+<img src="assets/projects/03-dany-pdi.svg" width="100%" alt="Dany PDI" />
+</a>
 
 </div>
 
-<br>
-
-<img src="assets/sections/07.svg" width="100%" alt="0x07 · ping dany" />
+### `05 / ping dany`
 
 <div align="center">
 
-<a href="mailto:daniellycrgomes@gmail.com"><img src="https://img.shields.io/badge/email-daniellycrgomes@gmail.com-100A16?style=for-the-badge&logo=gmail&logoColor=white&labelColor=FF2E88" alt="Email" /></a>
-<a href="http://www.linkedin.com/in/danielly-gomes/"><img src="https://img.shields.io/badge/linkedin-danielly--gomes-100A16?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=B48CFF" alt="LinkedIn" /></a>
-<a href="https://www.instagram.com/gmsdany/"><img src="https://img.shields.io/badge/instagram-@gmsdany-100A16?style=for-the-badge&logo=instagram&logoColor=white&labelColor=FF7AB6" alt="Instagram" /></a>
+<a href="mailto:daniellycrgomes@gmail.com">Email</a> ·
+<a href="https://www.linkedin.com/in/danielly-gomes/">LinkedIn</a> ·
+<a href="https://www.instagram.com/gmsdany/">Instagram</a>
 
 <br><br>
 
-<img src="assets/shutdown.svg" width="100%" alt="dany@os: sudo shutdown -h now → shutdown cancelado: ainda tem muita coisa para aprender. Reiniciando loop: estudar, construir, errar, aprender. Obrigada pela visita." />
+<img src="assets/shutdown.svg" width="100%" alt="Ainda tem muita coisa para aprender. Reiniciando o loop." />
 
 </div>
+```
