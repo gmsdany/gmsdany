@@ -37,7 +37,7 @@ Tenho um carinho especial pelo backend, mas gosto de circular pelo stack inteiro
 
 Gosto de entender como as coisas funcionam por dentro, transformar ideias em projetos e aprender tecnologias novas.
 
-```java
+
 while (dany.isCurious()) {
     praticar();
     construir();
