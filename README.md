@@ -1,4 +1,3 @@
-```html
 <!--
   DANY/OS
   curiosidade.exe nunca para de executar
@@ -44,9 +43,8 @@ while (dany.isCurious()) {
     construir();
     aprender();
 }
-```
 
-### `02 / hello --all`
+02 / hello --all
 
 <div align="center">
 
@@ -57,28 +55,19 @@ while (dany.isCurious()) {
 <details>
 <summary><b>abrir lab/</b> — códigos-fonte</summary>
 
-```java
 // Java
 System.out.println("Hello, World!");
-```
 
-```javascript
 // JavaScript
 console.log("Hello, World!");
-```
 
-```python
 # Python
 print("Hello, World!")
-```
 
-```typescript
 // TypeScript
 const greeting: string = "Hello, World!";
 console.log(greeting);
-```
 
-```c
 // C
 #include <stdio.h>
 
@@ -86,9 +75,7 @@ int main(void) {
     printf("Hello, World!\n");
     return 0;
 }
-```
 
-```cpp
 // C++
 #include <iostream>
 
@@ -96,14 +83,10 @@ int main() {
     std::cout << "Hello, World!" << std::endl;
     return 0;
 }
-```
 
-```sql
 -- SQL
 SELECT 'Hello, World!' AS greeting;
-```
 
-```java
 // Spring Boot
 @RestController
 public class HelloController {
@@ -112,9 +95,7 @@ public class HelloController {
         return "Hello, World!";
     }
 }
-```
 
-```go
 // Go
 package main
 
@@ -123,44 +104,33 @@ import "fmt"
 func main() {
     fmt.Println("Hello, World!")
 }
-```
 
-```jsx
 // React
 export default function Hello() {
     return <h1>Hello, World!</h1>;
 }
-```
 
-```csharp
 // C#
 Console.WriteLine("Hello, World!");
-```
 
-```rust
 // Rust
 fn main() {
     println!("Hello, World!");
 }
-```
 
-```typescript
 // Angular
 @Component({
     selector: 'app-hello',
     template: `<h1>Hello, World!</h1>`
 })
 export class HelloComponent {}
-```
 
-```bash
 # Bash
 echo "Hello, World!"
-```
 
 </details>
 
-### `03 / stack`
+03 / stack
 
 <div align="center">
 
@@ -168,7 +138,7 @@ echo "Hello, World!"
 
 </div>
 
-### `04 / projects`
+04 / projects
 
 <div align="center">
 
@@ -176,17 +146,13 @@ echo "Hello, World!"
 <img src="assets/projects/01-bot-transporte-escolar.svg" width="100%" alt="Bot de Caronas" />
 </a>
 
-<a href="https://github.com/gmsdany/MIA">
-<img src="assets/projects/02-mia.svg" width="100%" alt="MIA" />
-</a>
+<a href="https://github.com/gmsdany/MIA"> <img src="assets/projects/02-mia.svg" width="100%" alt="MIA" /> </a>
 
-<a href="https://gmsdany.github.io/dany-pdi/">
-<img src="assets/projects/03-dany-pdi.svg" width="100%" alt="Dany PDI" />
-</a>
+<a href="https://gmsdany.github.io/dany-pdi/"> <img src="assets/projects/03-dany-pdi.svg" width="100%" alt="Dany PDI" /> </a>
 
 </div>
 
-### `05 / ping dany`
+05 / ping dany
 
 <div align="center">
 
