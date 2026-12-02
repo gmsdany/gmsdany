@@ -191,7 +191,6 @@ echo "Hello, World!"
   </tr>
 </table>
 
-<sub><code>status: compilando</code> — uma stack em construção, estudada um commit de cada vez.</sub>
 
 </div>
 
@@ -213,7 +212,6 @@ echo "Hello, World!"
   <img src="https://raw.githubusercontent.com/gmsdany/gmsdany/output/snake-dany-dark.svg" width="100%" alt="Cobrinha rosa percorrendo o gráfico de contribuições da Dany." />
 </picture>
 
-<sub><code>garbage_collector.exe</code> — a cobrinha rosa que come meus commits todo dia.</sub>
 
 </div>
 
