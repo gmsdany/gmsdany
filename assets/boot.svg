@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img" aria-label="DANY/OS inicializando — Danielly Gomes, dev fullstack em formação">
+<title>DANY/OS inicializando — Danielly Gomes, dev fullstack em formação</title>
+<defs>
+<linearGradient id="wg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF2E88" stop-opacity=".9"/><stop offset=".45" stop-color="#2E1F38"/><stop offset="1" stop-color="#B48CFF" stop-opacity=".7"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FF2E88" stop-opacity=".28"/><stop offset="1" stop-color="#FF2E88" stop-opacity="0"/></radialGradient>
+<filter id="neon" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" result="b"/><feFlood flood-color="#FF2E88" flood-opacity=".85"/><feComposite in2="b" operator="in" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="c2"><rect x="-311.4" y="51.3" width="337.4" height="21.2" style="animation:ty3 1.26s steps(43,end) 0.35s forwards"/></clipPath>
+<clipPath id="c4"><rect x="-233.4" y="289.3" width="392.0" height="21.2" style="animation:ty5 1.15s steps(50,end) 4.61s forwards"/></clipPath>
+<clipPath id="c6"><rect x="178.9" y="117.3" width="181.4" height="21.2" style="animation:ty7 0.68s steps(23,end) 6.55s forwards"/></clipPath>
+<clipPath id="slice"><rect x="0" y="182" width="900" height="11"/></clipPath>
+<clipPath id="c8"><rect x="-408.8" y="246.3" width="573.2" height="22.5" style="animation:ty9 1.24s steps(68,end) 7.35s forwards"/></clipPath>
+<clipPath id="c10"><rect x="40.0" y="294.3" width="270.8" height="25.1" style="animation:ty11 1.27s steps(28,end) 8.94s forwards"/></clipPath>
+<pattern id="sl12" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" opacity=".025"/></pattern>
+</defs>
+<style>
+
+text{font-family:'JetBrains Mono','Fira Code','Cascadia Code','SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace;}
+@keyframes on{to{opacity:1}}
+@keyframes off{to{opacity:0}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.hide{opacity:0}
+
+
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.6)}50%{opacity:1;transform:scale(1)}}
+text{transform-box:fill-box;transform-origin:center}
+.g1{opacity:.75;animation:gl1 3.8s steps(1) 7s infinite}
+.g2{opacity:.8;animation:gl2 3.8s steps(1) 7s infinite}
+.g3{opacity:0;animation:gl3 3.8s steps(1) 7s infinite}
+.g0{animation:gl0 3.8s steps(1) 7s infinite}
+@keyframes gl0{0%,88%,100%{transform:none}90%{transform:translate(2px,0)}94%{transform:translate(-1px,0)}}
+@keyframes gl1{0%,88%,100%{transform:translate(-3px,0)}89%{transform:translate(-7px,2px)}92%{transform:translate(5px,-1px)}95%{transform:translate(-4px,1px)}}
+@keyframes gl2{0%,88%,100%{transform:translate(3px,0)}89%{transform:translate(6px,-2px)}92%{transform:translate(-5px,1px)}95%{transform:translate(3px,0)}}
+@keyframes gl3{0%,88%,100%{opacity:0;transform:none}89%{opacity:1;transform:translate(14px,0)}91%{opacity:1;transform:translate(-10px,0)}93%{opacity:0}}
+
+@keyframes ty3{to{transform:translateX(335.4px)}}
+@keyframes ty5{to{transform:translateX(390.0px)}}
+@keyframes ty7{to{transform:translateX(179.4px)}}
+@keyframes ty9{to{transform:translateX(571.2px)}}
+@keyframes ty11{to{transform:translateX(268.8px)}}
+</style>
+<rect x="0.5" y="0.5" width="899" height="429" rx="14" fill="#100A16" stroke="url(#wg1)" stroke-width="1.2"/>
+<path d="M14 0.5H886a13.5 13.5 0 0 1 13.5 13.5V34H0.5V14a13.5 13.5 0 0 1 13.5-13.5z" fill="#160F1E"/>
+<line x1="1" y1="34.5" x2="899" y2="34.5" stroke="#2E1F38"/>
+<circle cx="22" cy="17.5" r="5.5" fill="#FF2E88"/>
+<circle cx="40" cy="17.5" r="5.5" fill="#B48CFF"/>
+<circle cx="58" cy="17.5" r="5.5" fill="#4E3F58"/>
+<text x="450.0" y="22.0" font-size="12" font-weight="400" text-anchor="middle" textLength="165.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8A7590">dany@os — tty1 — boot ♡</tspan></text>
+<g style="animation:off .35s ease-in 6.1s forwards">
+<g clip-path="url(#c2)"><text x="26.0" y="66.0" font-size="13" font-weight="400" text-anchor="start" textLength="335.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">guest@github</tspan><tspan fill="#8A7590">:~$ </tspan><tspan fill="#F3E8EF">boot dany.os --user=gmsdany</tspan></text></g>
+<rect x="26.0" y="54.3" width="7.8" height="15.2" fill="#FF2E88" style="opacity:0;animation:ty3 1.26s steps(43,end) 0.35s forwards,on .01s linear 0.35s forwards,off .01s linear 1.66s forwards"/>
+<g style="opacity:0;animation:on 0.01s linear 1.96s forwards"><text x="26.0" y="91.0" font-size="13" font-weight="400" text-anchor="start" textLength="811.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58">[ 0.0012 ] </tspan><tspan fill="#F3E8EF">mounting /home/dany</tspan><tspan fill="#4E3F58"> ................................................................. </tspan><tspan fill="#8A7590">[ </tspan><tspan fill="#7DFFC4">OK </tspan><tspan fill="#8A7590"> ]</tspan></text></g>
+<g style="opacity:0;animation:on 0.01s linear 2.26s forwards"><text x="26.0" y="116.0" font-size="13" font-weight="400" text-anchor="start" textLength="811.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58">[ 0.0420 ] </tspan><tspan fill="#F3E8EF">loading kernel module curiosidade.ko</tspan><tspan fill="#4E3F58"> ................................................ </tspan><tspan fill="#8A7590">[ </tspan><tspan fill="#7DFFC4">OK </tspan><tspan fill="#8A7590"> ]</tspan></text></g>
+<g style="opacity:0;animation:on 0.01s linear 2.56s forwards"><text x="26.0" y="141.0" font-size="13" font-weight="400" text-anchor="start" textLength="811.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58">[ 0.0871 ] </tspan><tspan fill="#F3E8EF">starting java.runtime + spring-boot</tspan><tspan fill="#4E3F58"> ................................................. </tspan><tspan fill="#8A7590">[ </tspan><tspan fill="#7DFFC4">OK </tspan><tspan fill="#8A7590"> ]</tspan></text></g>
+<g style="opacity:0;animation:on 0.01s linear 2.86s forwards"><text x="26.0" y="166.0" font-size="13" font-weight="400" text-anchor="start" textLength="811.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58">[ 0.1203 ] </tspan><tspan fill="#F3E8EF">starting web.ui (typescript · angular · react)</tspan><tspan fill="#4E3F58"> ...................................... </tspan><tspan fill="#8A7590">[ </tspan><tspan fill="#7DFFC4">OK </tspan><tspan fill="#8A7590"> ]</tspan></text></g>
+<g style="opacity:0;animation:on 0.01s linear 3.16s forwards"><text x="26.0" y="191.0" font-size="13" font-weight="400" text-anchor="start" textLength="811.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58">[ 0.1597 ] </tspan><tspan fill="#F3E8EF">linking doctum-caratinga/ciencia-da-computacao</tspan><tspan fill="#4E3F58"> ...................................... </tspan><tspan fill="#8A7590">[ </tspan><tspan fill="#7DFFC4">OK </tspan><tspan fill="#8A7590"> ]</tspan></text></g>
+<g style="opacity:0;animation:on 0.01s linear 3.46s forwards"><text x="26.0" y="216.0" font-size="13" font-weight="400" text-anchor="start" textLength="811.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58">[ 0.1988 ] </tspan><tspan fill="#F3E8EF">attaching cwi-software/estagio-fullstack</tspan><tspan fill="#4E3F58"> ............................................ </tspan><tspan fill="#8A7590">[ </tspan><tspan fill="#7DFFC4">OK </tspan><tspan fill="#8A7590"> ]</tspan></text></g>
+<g style="opacity:0;animation:on 0.01s linear 3.76s forwards"><text x="26.0" y="241.0" font-size="13" font-weight="400" text-anchor="start" textLength="811.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58">[ 0.2310 ] </tspan><tspan fill="#F3E8EF">injecting girlhood.css</tspan><tspan fill="#4E3F58"> .............................................................. </tspan><tspan fill="#8A7590">[ </tspan><tspan fill="#FF2E88">OK </tspan><tspan fill="#8A7590"> ]</tspan></text></g>
+<g style="opacity:0;animation:on 0.01s linear 4.06s forwards"><text x="26.0" y="266.0" font-size="13" font-weight="400" text-anchor="start" textLength="811.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58">[ 0.2711 ] </tspan><tspan fill="#F3E8EF">compiling future.exe</tspan><tspan fill="#4E3F58"> ................................................................ </tspan><tspan fill="#8A7590">[ </tspan><tspan fill="#FFD38A">WIP</tspan><tspan fill="#8A7590"> ]</tspan></text></g>
+<g style="opacity:0;animation:on 0.01s linear 4.56s forwards"><text x="26.0" y="304.0" font-size="13" font-weight="400" text-anchor="start" textLength="132.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#B48CFF">loading DANY/OS  </tspan></text></g>
+<g style="opacity:0;animation:on 0.01s linear 4.56s forwards"><text x="158.6" y="304.0" font-size="13" font-weight="400" text-anchor="start" textLength="390.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58">░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</tspan></text></g>
+<g style="opacity:0;animation:on 0.01s linear 4.56s forwards">
+<g clip-path="url(#c4)"><text x="158.6" y="304.0" font-size="13" font-weight="400" text-anchor="start" textLength="390.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">██████████████████████████████████████████████████</tspan></text></g>
+<rect x="158.6" y="292.3" width="7.8" height="15.2" fill="#FF2E88" style="opacity:0;animation:ty5 1.15s steps(50,end) 4.61s forwards,on .01s linear 4.61s forwards,off .01s linear 5.81s forwards"/>
+</g>
+<g style="opacity:0;animation:on 0.01s linear 5.81s forwards"><text x="564.2" y="304.0" font-size="13" font-weight="400" text-anchor="start" textLength="31.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">100%</tspan></text></g>
+</g>
+<ellipse cx="450" cy="215" rx="380" ry="130" fill="url(#glow)" style="opacity:0;animation:on 1.2s linear 6.45s forwards"/>
+<g style="opacity:0;animation:on 0.01s linear 6.45s forwards">
+<g clip-path="url(#c6)"><text x="360.3" y="132.0" font-size="13" font-weight="400" text-anchor="start" textLength="179.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8A7590">// hello, world. eu sou</tspan></text></g>
+<rect x="360.3" y="120.3" width="7.8" height="15.2" fill="#FF2E88" style="opacity:0;animation:ty7 0.68s steps(23,end) 6.55s forwards,on .01s linear 6.55s forwards,off .01s linear 7.28s forwards"/>
+<g class="g1"><text x="450.0" y="214.0" font-size="62" font-weight="800" text-anchor="middle" textLength="520.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#B48CFF">DANIELLY GOMES</tspan></text></g>
+<g class="g2"><text x="450.0" y="214.0" font-size="62" font-weight="800" text-anchor="middle" textLength="520.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">DANIELLY GOMES</tspan></text></g>
+<g filter="url(#neon)" class="g0"><text x="450.0" y="214.0" font-size="62" font-weight="800" text-anchor="middle" textLength="520.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">DANIELLY GOMES</tspan></text></g>
+<g clip-path="url(#slice)"><g class="g3"><text x="450.0" y="214.0" font-size="62" font-weight="800" text-anchor="middle" textLength="520.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">DANIELLY GOMES</tspan></text></g></g>
+</g>
+<g style="opacity:0;animation:on 0.01s linear 7.25s forwards">
+<g clip-path="url(#c8)"><text x="164.4" y="262.0" font-size="14" font-weight="400" text-anchor="start" textLength="571.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">dev fullstack em formação</tspan><tspan fill="#FF2E88">  ·  </tspan><tspan fill="#F3E8EF">ciência da computação</tspan><tspan fill="#FF2E88">  ·  </tspan><tspan fill="#F3E8EF">CWI Software</tspan></text></g>
+<rect x="164.4" y="249.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:ty9 1.24s steps(68,end) 7.35s forwards,on .01s linear 7.35s forwards,off .01s linear 8.64s forwards"/>
+<g clip-path="url(#c10)"><text x="310.8" y="312.0" font-size="16" font-weight="700" text-anchor="start" textLength="268.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8A7590">&gt; mas pode me chamar de </tspan><tspan fill="#FF2E88">dany</tspan></text></g>
+<rect x="310.8" y="297.3" width="9.6" height="19.1" fill="#FF2E88" style="opacity:0;animation:ty11 1.27s steps(28,end) 8.94s forwards,on .01s linear 8.94s forwards,off .01s linear 10.26s forwards"/>
+<rect x="579.6" y="297.3" width="9.6" height="19.1" fill="#FF2E88" style="opacity:0;animation:blink 1s steps(1) 10.26s infinite"/>
+</g>
+<text x="120" y="120" font-size="18" fill="#B48CFF" style="opacity:0;animation:twinkle 2.6s ease-in-out 7.05s infinite">✦</text>
+<text x="790" y="150" font-size="14" fill="#FF7AB6" style="opacity:0;animation:twinkle 2.6s ease-in-out 7.50s infinite">✦</text>
+<text x="160" y="300" font-size="11" fill="#B48CFF" style="opacity:0;animation:twinkle 2.6s ease-in-out 7.95s infinite">✦</text>
+<text x="755" y="300" font-size="20" fill="#FF7AB6" style="opacity:0;animation:twinkle 2.6s ease-in-out 8.40s infinite">✦</text>
+<text x="690" y="108" font-size="9" fill="#B48CFF" style="opacity:0;animation:twinkle 2.6s ease-in-out 8.85s infinite">✦</text>
+<g style="opacity:0;animation:on 0.6s linear 6.85s forwards">
+<line x1="26" y1="370" x2="874" y2="370" stroke="#2E1F38"/>
+<text x="26.0" y="396.0" font-size="12" font-weight="400" text-anchor="start" textLength="252.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7DFFC4">● </tspan><tspan fill="#8A7590">online</tspan><tspan fill="#FF2E88">   ⌁ </tspan><tspan fill="#8A7590">Tarumirim, MG · Brasil</tspan></text>
+<text x="874.0" y="396.0" font-size="12" font-weight="400" text-anchor="end" textLength="302.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8A7590">java </tspan><tspan fill="#FF2E88">· </tspan><tspan fill="#8A7590">spring </tspan><tspan fill="#FF2E88">· </tspan><tspan fill="#8A7590">ts </tspan><tspan fill="#FF2E88">· </tspan><tspan fill="#8A7590">angular </tspan><tspan fill="#FF2E88">· </tspan><tspan fill="#8A7590">react </tspan><tspan fill="#FF2E88">· </tspan><tspan fill="#8A7590">sql</tspan></text>
+</g>
+<rect x="1" y="35" width="898" height="394" fill="url(#sl12)" pointer-events="none"/>
+</svg>

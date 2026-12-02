@@ -1,0 +1,623 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" aria-label="Hello, World! Lab — o mesmo Hello, World! executado em 14 linguagens">
+<title>Hello, World! Lab — o mesmo Hello, World! executado em 14 linguagens</title>
+<defs>
+<linearGradient id="wg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF2E88" stop-opacity=".9"/><stop offset=".45" stop-color="#2E1F38"/><stop offset="1" stop-color="#B48CFF" stop-opacity=".7"/></linearGradient>
+<filter id="hg" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="c2"><rect x="100.0" y="86.3" width="170.0" height="22.5" style="animation:lt3 50.4s linear 0.25s infinite"/></clipPath>
+<clipPath id="c5"><rect x="-101.6" y="111.3" width="371.6" height="22.5" style="animation:lt6 50.4s linear 0.57s infinite"/></clipPath>
+<clipPath id="c8"><rect x="-101.6" y="136.3" width="371.6" height="22.5" style="animation:lt9 50.4s linear 1.22s infinite"/></clipPath>
+<clipPath id="c11"><rect x="226.0" y="161.3" width="44.0" height="22.5" style="animation:lt12 50.4s linear 1.88s infinite"/></clipPath>
+<clipPath id="c14"><rect x="259.6" y="186.3" width="10.4" height="22.5" style="animation:lt15 50.4s linear 2.01s infinite"/></clipPath>
+<clipPath id="c17"><rect x="-93.6" y="359.3" width="329.6" height="21.2" style="animation:lt18 50.4s linear 2.29s infinite"/></clipPath>
+<clipPath id="c20"><rect x="24.4" y="86.3" width="245.6" height="22.5" style="animation:lt21 50.4s linear 3.85s infinite"/></clipPath>
+<clipPath id="c23"><rect x="39.0" y="359.3" width="197.0" height="21.2" style="animation:lt24 50.4s linear 4.44s infinite"/></clipPath>
+<clipPath id="c26"><rect x="83.2" y="86.3" width="186.8" height="22.5" style="animation:lt27 50.4s linear 7.45s infinite"/></clipPath>
+<clipPath id="c29"><rect x="23.4" y="359.3" width="212.6" height="21.2" style="animation:lt30 50.4s linear 7.94s infinite"/></clipPath>
+<clipPath id="c32"><rect x="116.8" y="86.3" width="153.2" height="22.5" style="animation:lt33 50.4s linear 11.05s infinite"/></clipPath>
+<clipPath id="c35"><rect x="133.6" y="136.3" width="136.4" height="22.5" style="animation:lt36 50.4s linear 11.37s infinite"/></clipPath>
+<clipPath id="c38"><rect x="16.0" y="161.3" width="254.0" height="22.5" style="animation:lt39 50.4s linear 11.63s infinite"/></clipPath>
+<clipPath id="c41"><rect x="158.8" y="186.3" width="111.2" height="22.5" style="animation:lt42 50.4s linear 12.08s infinite"/></clipPath>
+<clipPath id="c44"><rect x="259.6" y="211.3" width="10.4" height="22.5" style="animation:lt45 50.4s linear 12.30s infinite"/></clipPath>
+<clipPath id="c47"><rect x="-101.4" y="359.3" width="337.4" height="21.2" style="animation:lt48 50.4s linear 12.58s infinite"/></clipPath>
+<clipPath id="c50"><rect x="-76.4" y="86.3" width="346.4" height="22.5" style="animation:lt51 50.4s linear 14.65s infinite"/></clipPath>
+<clipPath id="c53"><rect x="83.2" y="111.3" width="186.8" height="22.5" style="animation:lt54 50.4s linear 15.27s infinite"/></clipPath>
+<clipPath id="c56"><rect x="15.6" y="359.3" width="220.4" height="21.2" style="animation:lt57 50.4s linear 15.76s infinite"/></clipPath>
+<clipPath id="c59"><rect x="108.4" y="86.3" width="161.6" height="22.5" style="animation:lt60 50.4s linear 18.25s infinite"/></clipPath>
+<clipPath id="c62"><rect x="167.2" y="136.3" width="102.8" height="22.5" style="animation:lt63 50.4s linear 18.58s infinite"/></clipPath>
+<clipPath id="c65"><rect x="-118.4" y="161.3" width="388.4" height="22.5" style="animation:lt66 50.4s linear 18.78s infinite"/></clipPath>
+<clipPath id="c68"><rect x="158.8" y="186.3" width="111.2" height="22.5" style="animation:lt69 50.4s linear 19.47s infinite"/></clipPath>
+<clipPath id="c71"><rect x="259.6" y="211.3" width="10.4" height="22.5" style="animation:lt72 50.4s linear 19.69s infinite"/></clipPath>
+<clipPath id="c74"><rect x="-117.0" y="359.3" width="353.0" height="21.2" style="animation:lt75 50.4s linear 19.97s infinite"/></clipPath>
+<clipPath id="c77"><rect x="-26.0" y="86.3" width="296.0" height="22.5" style="animation:lt78 50.4s linear 21.85s infinite"/></clipPath>
+<clipPath id="c80"><rect x="7.8" y="359.3" width="228.2" height="21.2" style="animation:lt81 50.4s linear 22.53s infinite"/></clipPath>
+<clipPath id="c83"><rect x="142.0" y="86.3" width="128.0" height="22.5" style="animation:lt84 50.4s linear 25.45s infinite"/></clipPath>
+<clipPath id="c86"><rect x="16.0" y="111.3" width="254.0" height="22.5" style="animation:lt87 50.4s linear 25.69s infinite"/></clipPath>
+<clipPath id="c89"><rect x="58.0" y="136.3" width="212.0" height="22.5" style="animation:lt90 50.4s linear 26.15s infinite"/></clipPath>
+<clipPath id="c92"><rect x="41.2" y="161.3" width="228.8" height="22.5" style="animation:lt93 50.4s linear 26.54s infinite"/></clipPath>
+<clipPath id="c95"><rect x="7.6" y="186.3" width="262.4" height="22.5" style="animation:lt96 50.4s linear 26.96s infinite"/></clipPath>
+<clipPath id="c98"><rect x="226.0" y="211.3" width="44.0" height="22.5" style="animation:lt99 50.4s linear 27.43s infinite"/></clipPath>
+<clipPath id="c101"><rect x="259.6" y="236.3" width="10.4" height="22.5" style="animation:lt102 50.4s linear 27.56s infinite"/></clipPath>
+<clipPath id="c104"><rect x="-54.6" y="359.3" width="290.6" height="21.2" style="animation:lt105 50.4s linear 27.84s infinite"/></clipPath>
+<clipPath id="c107"><rect x="167.2" y="86.3" width="102.8" height="22.5" style="animation:lt108 50.4s linear 29.05s infinite"/></clipPath>
+<clipPath id="c110"><rect x="167.2" y="136.3" width="102.8" height="22.5" style="animation:lt111 50.4s linear 29.28s infinite"/></clipPath>
+<clipPath id="c113"><rect x="158.8" y="186.3" width="111.2" height="22.5" style="animation:lt114 50.4s linear 29.51s infinite"/></clipPath>
+<clipPath id="c116"><rect x="-0.8" y="211.3" width="270.8" height="22.5" style="animation:lt117 50.4s linear 29.73s infinite"/></clipPath>
+<clipPath id="c119"><rect x="259.6" y="236.3" width="10.4" height="22.5" style="animation:lt120 50.4s linear 30.22s infinite"/></clipPath>
+<clipPath id="c122"><rect x="23.4" y="359.3" width="212.6" height="21.2" style="animation:lt123 50.4s linear 30.50s infinite"/></clipPath>
+<clipPath id="c125"><rect x="-9.2" y="86.3" width="279.2" height="22.5" style="animation:lt126 50.4s linear 32.65s infinite"/></clipPath>
+<clipPath id="c128"><rect x="-0.8" y="111.3" width="270.8" height="22.5" style="animation:lt129 50.4s linear 33.15s infinite"/></clipPath>
+<clipPath id="c131"><rect x="259.6" y="136.3" width="10.4" height="22.5" style="animation:lt132 50.4s linear 33.64s infinite"/></clipPath>
+<clipPath id="c134"><rect x="54.6" y="359.3" width="181.4" height="21.2" style="animation:lt135 50.4s linear 33.92s infinite"/></clipPath>
+<clipPath id="c137"><rect x="-26.0" y="86.3" width="296.0" height="22.5" style="animation:lt138 50.4s linear 36.25s infinite"/></clipPath>
+<clipPath id="c140"><rect x="62.4" y="359.3" width="173.6" height="21.2" style="animation:lt141 50.4s linear 36.93s infinite"/></clipPath>
+<clipPath id="c143"><rect x="175.6" y="86.3" width="94.4" height="22.5" style="animation:lt144 50.4s linear 39.85s infinite"/></clipPath>
+<clipPath id="c146"><rect x="16.0" y="111.3" width="254.0" height="22.5" style="animation:lt147 50.4s linear 40.04s infinite"/></clipPath>
+<clipPath id="c149"><rect x="259.6" y="136.3" width="10.4" height="22.5" style="animation:lt150 50.4s linear 40.50s infinite"/></clipPath>
+<clipPath id="c152"><rect x="70.2" y="359.3" width="165.8" height="21.2" style="animation:lt153 50.4s linear 40.78s infinite"/></clipPath>
+<clipPath id="c155"><rect x="167.2" y="86.3" width="102.8" height="22.5" style="animation:lt156 50.4s linear 43.45s infinite"/></clipPath>
+<clipPath id="c158"><rect x="66.4" y="111.3" width="203.6" height="22.5" style="animation:lt159 50.4s linear 43.65s infinite"/></clipPath>
+<clipPath id="c161"><rect x="-34.4" y="136.3" width="304.4" height="22.5" style="animation:lt162 50.4s linear 44.02s infinite"/></clipPath>
+<clipPath id="c164"><rect x="251.2" y="161.3" width="18.8" height="22.5" style="animation:lt165 50.4s linear 44.57s infinite"/></clipPath>
+<clipPath id="c167"><rect x="16.0" y="186.3" width="254.0" height="22.5" style="animation:lt168 50.4s linear 44.70s infinite"/></clipPath>
+<clipPath id="c170"><rect x="78.0" y="359.3" width="158.0" height="21.2" style="animation:lt171 50.4s linear 45.31s infinite"/></clipPath>
+<clipPath id="c173"><rect x="108.4" y="86.3" width="161.6" height="22.5" style="animation:lt174 50.4s linear 47.05s infinite"/></clipPath>
+<clipPath id="c176"><rect x="100.0" y="111.3" width="170.0" height="22.5" style="animation:lt177 50.4s linear 47.35s infinite"/></clipPath>
+<clipPath id="c179"><rect x="39.0" y="359.3" width="197.0" height="21.2" style="animation:lt180 50.4s linear 47.82s infinite"/></clipPath>
+<pattern id="sl182" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" opacity=".025"/></pattern>
+</defs>
+<style>
+
+text{font-family:'JetBrains Mono','Fira Code','Cascadia Code','SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace;}
+@keyframes on{to{opacity:1}}
+@keyframes off{to{opacity:0}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.hide{opacity:0}
+
+@keyframes v0{0%,7.044%{opacity:1}7.054%,100%{opacity:0}}
+@keyframes lt3{0%{transform:translateX(0);animation-timing-function:steps(20,end)}0.567%,100%{transform:translateX(168.0px)}}
+@keyframes lc4{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(20,end)}0.567%{transform:translateX(168.0px);opacity:1;animation-timing-function:steps(1,end)}0.924%,100%{transform:translateX(168.0px);opacity:0}}
+@keyframes lt6{0%{transform:translateX(0);animation-timing-function:steps(44,end)}1.247%,100%{transform:translateX(369.6px)}}
+@keyframes lc7{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(44,end)}1.247%{transform:translateX(369.6px);opacity:1;animation-timing-function:steps(1,end)}1.604%,100%{transform:translateX(369.6px);opacity:0}}
+@keyframes lt9{0%{transform:translateX(0);animation-timing-function:steps(44,end)}1.247%,100%{transform:translateX(369.6px)}}
+@keyframes lc10{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(44,end)}1.247%{transform:translateX(369.6px);opacity:1;animation-timing-function:steps(1,end)}1.604%,100%{transform:translateX(369.6px);opacity:0}}
+@keyframes lt12{0%{transform:translateX(0);animation-timing-function:steps(5,end)}0.198%,100%{transform:translateX(42.0px)}}
+@keyframes lc13{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(5,end)}0.198%{transform:translateX(42.0px);opacity:1;animation-timing-function:steps(1,end)}0.556%,100%{transform:translateX(42.0px);opacity:0}}
+@keyframes lt15{0%{transform:translateX(0);animation-timing-function:steps(1,end)}0.198%,100%{transform:translateX(8.4px)}}
+@keyframes lc16{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(1,end)}0.198%{transform:translateX(8.4px);opacity:1;animation-timing-function:steps(1,end)}0.556%,100%{transform:translateX(8.4px);opacity:0}}
+@keyframes lt18{0%{transform:translateX(0);animation-timing-function:steps(42,end)}1.515%,100%{transform:translateX(327.6px)}}
+@keyframes lc19{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(42,end)}1.515%{transform:translateX(327.6px);opacity:1;animation-timing-function:steps(1,end)}1.872%,100%{transform:translateX(327.6px);opacity:0}}
+@keyframes v1{0%,0.483%{opacity:1}0.493%,100%{opacity:0}}
+@keyframes lt21{0%{transform:translateX(0);animation-timing-function:steps(29,end)}0.822%,100%{transform:translateX(243.6px)}}
+@keyframes lc22{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(29,end)}0.822%{transform:translateX(243.6px);opacity:1;animation-timing-function:steps(1,end)}1.179%,100%{transform:translateX(243.6px);opacity:0}}
+@keyframes lt24{0%{transform:translateX(0);animation-timing-function:steps(25,end)}0.902%,100%{transform:translateX(195.0px)}}
+@keyframes lc25{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(25,end)}0.902%{transform:translateX(195.0px);opacity:1;animation-timing-function:steps(1,end)}1.259%,100%{transform:translateX(195.0px);opacity:0}}
+@keyframes v2{0%,3.971%{opacity:1}3.981%,100%{opacity:0}}
+@keyframes lt27{0%{transform:translateX(0);animation-timing-function:steps(22,end)}0.624%,100%{transform:translateX(184.8px)}}
+@keyframes lc28{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(22,end)}0.624%{transform:translateX(184.8px);opacity:1;animation-timing-function:steps(1,end)}0.981%,100%{transform:translateX(184.8px);opacity:0}}
+@keyframes lt30{0%{transform:translateX(0);animation-timing-function:steps(27,end)}0.974%,100%{transform:translateX(210.6px)}}
+@keyframes lc31{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(27,end)}0.974%{transform:translateX(210.6px);opacity:1;animation-timing-function:steps(1,end)}1.331%,100%{transform:translateX(210.6px);opacity:0}}
+@keyframes v3{0%,4.097%{opacity:1}4.107%,100%{opacity:0}}
+@keyframes lt33{0%{transform:translateX(0);animation-timing-function:steps(18,end)}0.510%,100%{transform:translateX(151.2px)}}
+@keyframes lc34{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(18,end)}0.510%{transform:translateX(151.2px);opacity:1;animation-timing-function:steps(1,end)}0.867%,100%{transform:translateX(151.2px);opacity:0}}
+@keyframes lt36{0%{transform:translateX(0);animation-timing-function:steps(16,end)}0.454%,100%{transform:translateX(134.4px)}}
+@keyframes lc37{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(16,end)}0.454%{transform:translateX(134.4px);opacity:1;animation-timing-function:steps(1,end)}0.811%,100%{transform:translateX(134.4px);opacity:0}}
+@keyframes lt39{0%{transform:translateX(0);animation-timing-function:steps(30,end)}0.850%,100%{transform:translateX(252.0px)}}
+@keyframes lc40{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(30,end)}0.850%{transform:translateX(252.0px);opacity:1;animation-timing-function:steps(1,end)}1.207%,100%{transform:translateX(252.0px);opacity:0}}
+@keyframes lt42{0%{transform:translateX(0);animation-timing-function:steps(13,end)}0.368%,100%{transform:translateX(109.2px)}}
+@keyframes lc43{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(13,end)}0.368%{transform:translateX(109.2px);opacity:1;animation-timing-function:steps(1,end)}0.726%,100%{transform:translateX(109.2px);opacity:0}}
+@keyframes lt45{0%{transform:translateX(0);animation-timing-function:steps(1,end)}0.198%,100%{transform:translateX(8.4px)}}
+@keyframes lc46{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(1,end)}0.198%{transform:translateX(8.4px);opacity:1;animation-timing-function:steps(1,end)}0.556%,100%{transform:translateX(8.4px);opacity:0}}
+@keyframes lt48{0%{transform:translateX(0);animation-timing-function:steps(43,end)}1.551%,100%{transform:translateX(335.4px)}}
+@keyframes lc49{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(43,end)}1.551%{transform:translateX(335.4px);opacity:1;animation-timing-function:steps(1,end)}1.908%,100%{transform:translateX(335.4px);opacity:0}}
+@keyframes v4{0%,1.465%{opacity:1}1.475%,100%{opacity:0}}
+@keyframes lt51{0%{transform:translateX(0);animation-timing-function:steps(41,end)}1.162%,100%{transform:translateX(344.4px)}}
+@keyframes lc52{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(41,end)}1.162%{transform:translateX(344.4px);opacity:1;animation-timing-function:steps(1,end)}1.519%,100%{transform:translateX(344.4px);opacity:0}}
+@keyframes lt54{0%{transform:translateX(0);animation-timing-function:steps(22,end)}0.624%,100%{transform:translateX(184.8px)}}
+@keyframes lc55{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(22,end)}0.624%{transform:translateX(184.8px);opacity:1;animation-timing-function:steps(1,end)}0.981%,100%{transform:translateX(184.8px);opacity:0}}
+@keyframes lt57{0%{transform:translateX(0);animation-timing-function:steps(28,end)}1.010%,100%{transform:translateX(218.4px)}}
+@keyframes lc58{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(28,end)}1.010%{transform:translateX(218.4px);opacity:1;animation-timing-function:steps(1,end)}1.367%,100%{transform:translateX(218.4px);opacity:0}}
+@keyframes v5{0%,2.839%{opacity:1}2.849%,100%{opacity:0}}
+@keyframes lt60{0%{transform:translateX(0);animation-timing-function:steps(19,end)}0.539%,100%{transform:translateX(159.6px)}}
+@keyframes lc61{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(19,end)}0.539%{transform:translateX(159.6px);opacity:1;animation-timing-function:steps(1,end)}0.896%,100%{transform:translateX(159.6px);opacity:0}}
+@keyframes lt63{0%{transform:translateX(0);animation-timing-function:steps(12,end)}0.340%,100%{transform:translateX(100.8px)}}
+@keyframes lc64{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(12,end)}0.340%{transform:translateX(100.8px);opacity:1;animation-timing-function:steps(1,end)}0.697%,100%{transform:translateX(100.8px);opacity:0}}
+@keyframes lt66{0%{transform:translateX(0);animation-timing-function:steps(46,end)}1.304%,100%{transform:translateX(386.4px)}}
+@keyframes lc67{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(46,end)}1.304%{transform:translateX(386.4px);opacity:1;animation-timing-function:steps(1,end)}1.661%,100%{transform:translateX(386.4px);opacity:0}}
+@keyframes lt69{0%{transform:translateX(0);animation-timing-function:steps(13,end)}0.368%,100%{transform:translateX(109.2px)}}
+@keyframes lc70{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(13,end)}0.368%{transform:translateX(109.2px);opacity:1;animation-timing-function:steps(1,end)}0.726%,100%{transform:translateX(109.2px);opacity:0}}
+@keyframes lt72{0%{transform:translateX(0);animation-timing-function:steps(1,end)}0.198%,100%{transform:translateX(8.4px)}}
+@keyframes lc73{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(1,end)}0.198%{transform:translateX(8.4px);opacity:1;animation-timing-function:steps(1,end)}0.556%,100%{transform:translateX(8.4px);opacity:0}}
+@keyframes lt75{0%{transform:translateX(0);animation-timing-function:steps(45,end)}1.623%,100%{transform:translateX(351.0px)}}
+@keyframes lc76{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(45,end)}1.623%{transform:translateX(351.0px);opacity:1;animation-timing-function:steps(1,end)}1.981%,100%{transform:translateX(351.0px);opacity:0}}
+@keyframes v6{0%,1.024%{opacity:1}1.034%,100%{opacity:0}}
+@keyframes lt78{0%{transform:translateX(0);animation-timing-function:steps(35,end)}0.992%,100%{transform:translateX(294.0px)}}
+@keyframes lc79{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(35,end)}0.992%{transform:translateX(294.0px);opacity:1;animation-timing-function:steps(1,end)}1.349%,100%{transform:translateX(294.0px);opacity:0}}
+@keyframes lt81{0%{transform:translateX(0);animation-timing-function:steps(29,end)}1.046%,100%{transform:translateX(226.2px)}}
+@keyframes lc82{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(29,end)}1.046%{transform:translateX(226.2px);opacity:1;animation-timing-function:steps(1,end)}1.403%,100%{transform:translateX(226.2px);opacity:0}}
+@keyframes v7{0%,3.656%{opacity:1}3.666%,100%{opacity:0}}
+@keyframes lt84{0%{transform:translateX(0);animation-timing-function:steps(15,end)}0.425%,100%{transform:translateX(126.0px)}}
+@keyframes lc85{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(15,end)}0.425%{transform:translateX(126.0px);opacity:1;animation-timing-function:steps(1,end)}0.782%,100%{transform:translateX(126.0px);opacity:0}}
+@keyframes lt87{0%{transform:translateX(0);animation-timing-function:steps(30,end)}0.850%,100%{transform:translateX(252.0px)}}
+@keyframes lc88{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(30,end)}0.850%{transform:translateX(252.0px);opacity:1;animation-timing-function:steps(1,end)}1.207%,100%{transform:translateX(252.0px);opacity:0}}
+@keyframes lt90{0%{transform:translateX(0);animation-timing-function:steps(25,end)}0.709%,100%{transform:translateX(210.0px)}}
+@keyframes lc91{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(25,end)}0.709%{transform:translateX(210.0px);opacity:1;animation-timing-function:steps(1,end)}1.066%,100%{transform:translateX(210.0px);opacity:0}}
+@keyframes lt93{0%{transform:translateX(0);animation-timing-function:steps(27,end)}0.765%,100%{transform:translateX(226.8px)}}
+@keyframes lc94{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(27,end)}0.765%{transform:translateX(226.8px);opacity:1;animation-timing-function:steps(1,end)}1.122%,100%{transform:translateX(226.8px);opacity:0}}
+@keyframes lt96{0%{transform:translateX(0);animation-timing-function:steps(31,end)}0.879%,100%{transform:translateX(260.4px)}}
+@keyframes lc97{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(31,end)}0.879%{transform:translateX(260.4px);opacity:1;animation-timing-function:steps(1,end)}1.236%,100%{transform:translateX(260.4px);opacity:0}}
+@keyframes lt99{0%{transform:translateX(0);animation-timing-function:steps(5,end)}0.198%,100%{transform:translateX(42.0px)}}
+@keyframes lc100{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(5,end)}0.198%{transform:translateX(42.0px);opacity:1;animation-timing-function:steps(1,end)}0.556%,100%{transform:translateX(42.0px);opacity:0}}
+@keyframes lt102{0%{transform:translateX(0);animation-timing-function:steps(1,end)}0.198%,100%{transform:translateX(8.4px)}}
+@keyframes lc103{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(1,end)}0.198%{transform:translateX(8.4px);opacity:1;animation-timing-function:steps(1,end)}0.556%,100%{transform:translateX(8.4px);opacity:0}}
+@keyframes lt105{0%{transform:translateX(0);animation-timing-function:steps(37,end)}1.335%,100%{transform:translateX(288.6px)}}
+@keyframes lc106{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(37,end)}1.335%{transform:translateX(288.6px);opacity:1;animation-timing-function:steps(1,end)}1.692%,100%{transform:translateX(288.6px);opacity:0}}
+@keyframes v8{0%,-0.022%{opacity:1}-0.012%,100%{opacity:0}}
+@keyframes lt108{0%{transform:translateX(0);animation-timing-function:steps(12,end)}0.340%,100%{transform:translateX(100.8px)}}
+@keyframes lc109{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(12,end)}0.340%{transform:translateX(100.8px);opacity:1;animation-timing-function:steps(1,end)}0.697%,100%{transform:translateX(100.8px);opacity:0}}
+@keyframes lt111{0%{transform:translateX(0);animation-timing-function:steps(12,end)}0.340%,100%{transform:translateX(100.8px)}}
+@keyframes lc112{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(12,end)}0.340%{transform:translateX(100.8px);opacity:1;animation-timing-function:steps(1,end)}0.697%,100%{transform:translateX(100.8px);opacity:0}}
+@keyframes lt114{0%{transform:translateX(0);animation-timing-function:steps(13,end)}0.368%,100%{transform:translateX(109.2px)}}
+@keyframes lc115{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(13,end)}0.368%{transform:translateX(109.2px);opacity:1;animation-timing-function:steps(1,end)}0.726%,100%{transform:translateX(109.2px);opacity:0}}
+@keyframes lt117{0%{transform:translateX(0);animation-timing-function:steps(32,end)}0.907%,100%{transform:translateX(268.8px)}}
+@keyframes lc118{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(32,end)}0.907%{transform:translateX(268.8px);opacity:1;animation-timing-function:steps(1,end)}1.264%,100%{transform:translateX(268.8px);opacity:0}}
+@keyframes lt120{0%{transform:translateX(0);animation-timing-function:steps(1,end)}0.198%,100%{transform:translateX(8.4px)}}
+@keyframes lc121{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(1,end)}0.198%{transform:translateX(8.4px);opacity:1;animation-timing-function:steps(1,end)}0.556%,100%{transform:translateX(8.4px);opacity:0}}
+@keyframes lt123{0%{transform:translateX(0);animation-timing-function:steps(27,end)}0.974%,100%{transform:translateX(210.6px)}}
+@keyframes lc124{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(27,end)}0.974%{transform:translateX(210.6px);opacity:1;animation-timing-function:steps(1,end)}1.331%,100%{transform:translateX(210.6px);opacity:0}}
+@keyframes v9{0%,2.209%{opacity:1}2.219%,100%{opacity:0}}
+@keyframes lt126{0%{transform:translateX(0);animation-timing-function:steps(33,end)}0.935%,100%{transform:translateX(277.2px)}}
+@keyframes lc127{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(33,end)}0.935%{transform:translateX(277.2px);opacity:1;animation-timing-function:steps(1,end)}1.293%,100%{transform:translateX(277.2px);opacity:0}}
+@keyframes lt129{0%{transform:translateX(0);animation-timing-function:steps(32,end)}0.907%,100%{transform:translateX(268.8px)}}
+@keyframes lc130{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(32,end)}0.907%{transform:translateX(268.8px);opacity:1;animation-timing-function:steps(1,end)}1.264%,100%{transform:translateX(268.8px);opacity:0}}
+@keyframes lt132{0%{transform:translateX(0);animation-timing-function:steps(1,end)}0.198%,100%{transform:translateX(8.4px)}}
+@keyframes lc133{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(1,end)}0.198%{transform:translateX(8.4px);opacity:1;animation-timing-function:steps(1,end)}0.556%,100%{transform:translateX(8.4px);opacity:0}}
+@keyframes lt135{0%{transform:translateX(0);animation-timing-function:steps(23,end)}0.830%,100%{transform:translateX(179.4px)}}
+@keyframes lc136{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(23,end)}0.830%{transform:translateX(179.4px);opacity:1;animation-timing-function:steps(1,end)}1.187%,100%{transform:translateX(179.4px);opacity:0}}
+@keyframes v10{0%,2.705%{opacity:1}2.715%,100%{opacity:0}}
+@keyframes lt138{0%{transform:translateX(0);animation-timing-function:steps(35,end)}0.992%,100%{transform:translateX(294.0px)}}
+@keyframes lc139{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(35,end)}0.992%{transform:translateX(294.0px);opacity:1;animation-timing-function:steps(1,end)}1.349%,100%{transform:translateX(294.0px);opacity:0}}
+@keyframes lt141{0%{transform:translateX(0);animation-timing-function:steps(22,end)}0.794%,100%{transform:translateX(171.6px)}}
+@keyframes lc142{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(22,end)}0.794%{transform:translateX(171.6px);opacity:1;animation-timing-function:steps(1,end)}1.151%,100%{transform:translateX(171.6px);opacity:0}}
+@keyframes v11{0%,3.909%{opacity:1}3.919%,100%{opacity:0}}
+@keyframes lt144{0%{transform:translateX(0);animation-timing-function:steps(11,end)}0.312%,100%{transform:translateX(92.4px)}}
+@keyframes lc145{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(11,end)}0.312%{transform:translateX(92.4px);opacity:1;animation-timing-function:steps(1,end)}0.669%,100%{transform:translateX(92.4px);opacity:0}}
+@keyframes lt147{0%{transform:translateX(0);animation-timing-function:steps(30,end)}0.850%,100%{transform:translateX(252.0px)}}
+@keyframes lc148{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(30,end)}0.850%{transform:translateX(252.0px);opacity:1;animation-timing-function:steps(1,end)}1.207%,100%{transform:translateX(252.0px);opacity:0}}
+@keyframes lt150{0%{transform:translateX(0);animation-timing-function:steps(1,end)}0.198%,100%{transform:translateX(8.4px)}}
+@keyframes lc151{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(1,end)}0.198%{transform:translateX(8.4px);opacity:1;animation-timing-function:steps(1,end)}0.556%,100%{transform:translateX(8.4px);opacity:0}}
+@keyframes lt153{0%{transform:translateX(0);animation-timing-function:steps(21,end)}0.758%,100%{transform:translateX(163.8px)}}
+@keyframes lc154{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(21,end)}0.758%{transform:translateX(163.8px);opacity:1;animation-timing-function:steps(1,end)}1.115%,100%{transform:translateX(163.8px);opacity:0}}
+@keyframes v12{0%,3.457%{opacity:1}3.467%,100%{opacity:0}}
+@keyframes lt156{0%{transform:translateX(0);animation-timing-function:steps(12,end)}0.340%,100%{transform:translateX(100.8px)}}
+@keyframes lc157{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(12,end)}0.340%{transform:translateX(100.8px);opacity:1;animation-timing-function:steps(1,end)}0.697%,100%{transform:translateX(100.8px);opacity:0}}
+@keyframes lt159{0%{transform:translateX(0);animation-timing-function:steps(24,end)}0.680%,100%{transform:translateX(201.6px)}}
+@keyframes lc160{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(24,end)}0.680%{transform:translateX(201.6px);opacity:1;animation-timing-function:steps(1,end)}1.037%,100%{transform:translateX(201.6px);opacity:0}}
+@keyframes lt162{0%{transform:translateX(0);animation-timing-function:steps(36,end)}1.020%,100%{transform:translateX(302.4px)}}
+@keyframes lc163{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(36,end)}1.020%{transform:translateX(302.4px);opacity:1;animation-timing-function:steps(1,end)}1.378%,100%{transform:translateX(302.4px);opacity:0}}
+@keyframes lt165{0%{transform:translateX(0);animation-timing-function:steps(2,end)}0.198%,100%{transform:translateX(16.8px)}}
+@keyframes lc166{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(2,end)}0.198%{transform:translateX(16.8px);opacity:1;animation-timing-function:steps(1,end)}0.556%,100%{transform:translateX(16.8px);opacity:0}}
+@keyframes lt168{0%{transform:translateX(0);animation-timing-function:steps(30,end)}0.850%,100%{transform:translateX(252.0px)}}
+@keyframes lc169{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(30,end)}0.850%{transform:translateX(252.0px);opacity:1;animation-timing-function:steps(1,end)}1.207%,100%{transform:translateX(252.0px);opacity:0}}
+@keyframes lt171{0%{transform:translateX(0);animation-timing-function:steps(20,end)}0.722%,100%{transform:translateX(156.0px)}}
+@keyframes lc172{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(20,end)}0.722%{transform:translateX(156.0px);opacity:1;animation-timing-function:steps(1,end)}1.079%,100%{transform:translateX(156.0px);opacity:0}}
+@keyframes v13{0%,1.645%{opacity:1}1.655%,100%{opacity:0}}
+@keyframes lt174{0%{transform:translateX(0);animation-timing-function:steps(19,end)}0.539%,100%{transform:translateX(159.6px)}}
+@keyframes lc175{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(19,end)}0.539%{transform:translateX(159.6px);opacity:1;animation-timing-function:steps(1,end)}0.896%,100%{transform:translateX(159.6px);opacity:0}}
+@keyframes lt177{0%{transform:translateX(0);animation-timing-function:steps(20,end)}0.567%,100%{transform:translateX(168.0px)}}
+@keyframes lc178{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(20,end)}0.567%{transform:translateX(168.0px);opacity:1;animation-timing-function:steps(1,end)}0.924%,100%{transform:translateX(168.0px);opacity:0}}
+@keyframes lt180{0%{transform:translateX(0);animation-timing-function:steps(25,end)}0.902%,100%{transform:translateX(195.0px)}}
+@keyframes lc181{0%{transform:translateX(0);opacity:1;animation-timing-function:steps(25,end)}0.902%{transform:translateX(195.0px);opacity:1;animation-timing-function:steps(1,end)}1.259%,100%{transform:translateX(195.0px);opacity:0}}
+@keyframes v14{0%,3.628%{opacity:1}3.638%,100%{opacity:0}}
+</style>
+<rect x="0.5" y="0.5" width="899" height="499" rx="14" fill="#100A16" stroke="url(#wg1)" stroke-width="1.2"/>
+<path d="M14 0.5H886a13.5 13.5 0 0 1 13.5 13.5V34H0.5V14a13.5 13.5 0 0 1 13.5-13.5z" fill="#160F1E"/>
+<line x1="1" y1="34.5" x2="899" y2="34.5" stroke="#2E1F38"/>
+<circle cx="22" cy="17.5" r="5.5" fill="#FF2E88"/>
+<circle cx="40" cy="17.5" r="5.5" fill="#B48CFF"/>
+<circle cx="58" cy="17.5" r="5.5" fill="#4E3F58"/>
+<text x="450.0" y="22.0" font-size="12" font-weight="400" text-anchor="middle" textLength="259.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8A7590">~/hello-world-lab — polyglot runtime</tspan></text>
+<rect x="1" y="35" width="214" height="464" fill="#160F1E" opacity=".55"/>
+<line x1="215" y1="35" x2="215" y2="499" stroke="#2E1F38"/>
+<text x="20.0" y="62.0" font-size="11" font-weight="700" text-anchor="start" textLength="92.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8A7590">EXPLORER</tspan><tspan fill="#FF7AB6">  lab/</tspan></text>
+<rect x="8" y="73" width="200" height="25" rx="6" fill="#FF2E88" fill-opacity=".14" stroke="#FF2E88" stroke-opacity=".55" style="opacity:0;animation:v0 50.4s linear 0.00s infinite"/>
+<circle cx="24" cy="85.5" r="4" fill="#F89820"/>
+<text x="36.0" y="90.0" font-size="12" font-weight="400" text-anchor="start" textLength="72.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">Hello.java</tspan></text>
+<rect x="8" y="101" width="200" height="25" rx="6" fill="#FF2E88" fill-opacity=".14" stroke="#FF2E88" stroke-opacity=".55" style="opacity:0;animation:v0 50.4s linear 3.60s infinite"/>
+<circle cx="24" cy="113.5" r="4" fill="#F7DF1E"/>
+<text x="36.0" y="118.0" font-size="12" font-weight="400" text-anchor="start" textLength="57.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">hello.js</tspan></text>
+<rect x="8" y="129" width="200" height="25" rx="6" fill="#FF2E88" fill-opacity=".14" stroke="#FF2E88" stroke-opacity=".55" style="opacity:0;animation:v0 50.4s linear 7.20s infinite"/>
+<circle cx="24" cy="141.5" r="4" fill="#4B8BBE"/>
+<text x="36.0" y="146.0" font-size="12" font-weight="400" text-anchor="start" textLength="57.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">hello.py</tspan></text>
+<rect x="8" y="157" width="200" height="25" rx="6" fill="#FF2E88" fill-opacity=".14" stroke="#FF2E88" stroke-opacity=".55" style="opacity:0;animation:v0 50.4s linear 10.80s infinite"/>
+<circle cx="24" cy="169.5" r="4" fill="#A8B9CC"/>
+<text x="36.0" y="174.0" font-size="12" font-weight="400" text-anchor="start" textLength="50.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">hello.c</tspan></text>
+<rect x="8" y="185" width="200" height="25" rx="6" fill="#FF2E88" fill-opacity=".14" stroke="#FF2E88" stroke-opacity=".55" style="opacity:0;animation:v0 50.4s linear 14.40s infinite"/>
+<circle cx="24" cy="197.5" r="4" fill="#3178C6"/>
+<text x="36.0" y="202.0" font-size="12" font-weight="400" text-anchor="start" textLength="57.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">hello.ts</tspan></text>
+<rect x="8" y="213" width="200" height="25" rx="6" fill="#FF2E88" fill-opacity=".14" stroke="#FF2E88" stroke-opacity=".55" style="opacity:0;animation:v0 50.4s linear 18.00s infinite"/>
+<circle cx="24" cy="225.5" r="4" fill="#659AD2"/>
+<text x="36.0" y="230.0" font-size="12" font-weight="400" text-anchor="start" textLength="64.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">hello.cpp</tspan></text>
+<rect x="8" y="241" width="200" height="25" rx="6" fill="#FF2E88" fill-opacity=".14" stroke="#FF2E88" stroke-opacity=".55" style="opacity:0;animation:v0 50.4s linear 21.60s infinite"/>
+<circle cx="24" cy="253.5" r="4" fill="#336791"/>
+<text x="36.0" y="258.0" font-size="12" font-weight="400" text-anchor="start" textLength="64.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">hello.sql</tspan></text>
+<rect x="8" y="269" width="200" height="25" rx="6" fill="#FF2E88" fill-opacity=".14" stroke="#FF2E88" stroke-opacity=".55" style="opacity:0;animation:v0 50.4s linear 25.20s infinite"/>
+<circle cx="24" cy="281.5" r="4" fill="#6DB33F"/>
+<text x="36.0" y="286.0" font-size="12" font-weight="400" text-anchor="start" textLength="144.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">HelloController.java</tspan></text>
+<rect x="8" y="297" width="200" height="25" rx="6" fill="#FF2E88" fill-opacity=".14" stroke="#FF2E88" stroke-opacity=".55" style="opacity:0;animation:v0 50.4s linear 28.80s infinite"/>
+<circle cx="24" cy="309.5" r="4" fill="#00ADD8"/>
+<text x="36.0" y="314.0" font-size="12" font-weight="400" text-anchor="start" textLength="57.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">hello.go</tspan></text>
+<rect x="8" y="325" width="200" height="25" rx="6" fill="#FF2E88" fill-opacity=".14" stroke="#FF2E88" stroke-opacity=".55" style="opacity:0;animation:v0 50.4s linear 32.40s infinite"/>
+<circle cx="24" cy="337.5" r="4" fill="#61DAFB"/>
+<text x="36.0" y="342.0" font-size="12" font-weight="400" text-anchor="start" textLength="64.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">Hello.jsx</tspan></text>
+<rect x="8" y="353" width="200" height="25" rx="6" fill="#FF2E88" fill-opacity=".14" stroke="#FF2E88" stroke-opacity=".55" style="opacity:0;animation:v0 50.4s linear 36.00s infinite"/>
+<circle cx="24" cy="365.5" r="4" fill="#9B4F96"/>
+<text x="36.0" y="370.0" font-size="12" font-weight="400" text-anchor="start" textLength="57.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">Hello.cs</tspan></text>
+<rect x="8" y="381" width="200" height="25" rx="6" fill="#FF2E88" fill-opacity=".14" stroke="#FF2E88" stroke-opacity=".55" style="opacity:0;animation:v0 50.4s linear 39.60s infinite"/>
+<circle cx="24" cy="393.5" r="4" fill="#DEA584"/>
+<text x="36.0" y="398.0" font-size="12" font-weight="400" text-anchor="start" textLength="50.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">main.rs</tspan></text>
+<rect x="8" y="409" width="200" height="25" rx="6" fill="#FF2E88" fill-opacity=".14" stroke="#FF2E88" stroke-opacity=".55" style="opacity:0;animation:v0 50.4s linear 43.20s infinite"/>
+<circle cx="24" cy="421.5" r="4" fill="#DD0031"/>
+<text x="36.0" y="426.0" font-size="12" font-weight="400" text-anchor="start" textLength="129.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">hello.component.ts</tspan></text>
+<rect x="8" y="437" width="200" height="25" rx="6" fill="#FF2E88" fill-opacity=".14" stroke="#FF2E88" stroke-opacity=".55" style="opacity:0;animation:v0 50.4s linear 46.80s infinite"/>
+<circle cx="24" cy="449.5" r="4" fill="#89E051"/>
+<text x="36.0" y="454.0" font-size="12" font-weight="400" text-anchor="start" textLength="57.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">hello.sh</tspan></text>
+<rect x="215" y="35" width="684" height="32" fill="#160F1E" opacity=".4"/>
+<line x1="215" y1="67.5" x2="899" y2="67.5" stroke="#2E1F38"/>
+<circle cx="705" cy="51" r="3.6" fill="#4E3F58"/>
+<circle cx="705" cy="51" r="3.6" fill="#FF2E88" style="opacity:0;animation:v0 50.4s linear 0.00s infinite"/>
+<circle cx="718" cy="51" r="3.6" fill="#4E3F58"/>
+<circle cx="718" cy="51" r="3.6" fill="#FF2E88" style="opacity:0;animation:v0 50.4s linear 3.60s infinite"/>
+<circle cx="731" cy="51" r="3.6" fill="#4E3F58"/>
+<circle cx="731" cy="51" r="3.6" fill="#FF2E88" style="opacity:0;animation:v0 50.4s linear 7.20s infinite"/>
+<circle cx="744" cy="51" r="3.6" fill="#4E3F58"/>
+<circle cx="744" cy="51" r="3.6" fill="#FF2E88" style="opacity:0;animation:v0 50.4s linear 10.80s infinite"/>
+<circle cx="757" cy="51" r="3.6" fill="#4E3F58"/>
+<circle cx="757" cy="51" r="3.6" fill="#FF2E88" style="opacity:0;animation:v0 50.4s linear 14.40s infinite"/>
+<circle cx="770" cy="51" r="3.6" fill="#4E3F58"/>
+<circle cx="770" cy="51" r="3.6" fill="#FF2E88" style="opacity:0;animation:v0 50.4s linear 18.00s infinite"/>
+<circle cx="783" cy="51" r="3.6" fill="#4E3F58"/>
+<circle cx="783" cy="51" r="3.6" fill="#FF2E88" style="opacity:0;animation:v0 50.4s linear 21.60s infinite"/>
+<circle cx="796" cy="51" r="3.6" fill="#4E3F58"/>
+<circle cx="796" cy="51" r="3.6" fill="#FF2E88" style="opacity:0;animation:v0 50.4s linear 25.20s infinite"/>
+<circle cx="809" cy="51" r="3.6" fill="#4E3F58"/>
+<circle cx="809" cy="51" r="3.6" fill="#FF2E88" style="opacity:0;animation:v0 50.4s linear 28.80s infinite"/>
+<circle cx="822" cy="51" r="3.6" fill="#4E3F58"/>
+<circle cx="822" cy="51" r="3.6" fill="#FF2E88" style="opacity:0;animation:v0 50.4s linear 32.40s infinite"/>
+<circle cx="835" cy="51" r="3.6" fill="#4E3F58"/>
+<circle cx="835" cy="51" r="3.6" fill="#FF2E88" style="opacity:0;animation:v0 50.4s linear 36.00s infinite"/>
+<circle cx="848" cy="51" r="3.6" fill="#4E3F58"/>
+<circle cx="848" cy="51" r="3.6" fill="#FF2E88" style="opacity:0;animation:v0 50.4s linear 39.60s infinite"/>
+<circle cx="861" cy="51" r="3.6" fill="#4E3F58"/>
+<circle cx="861" cy="51" r="3.6" fill="#FF2E88" style="opacity:0;animation:v0 50.4s linear 43.20s infinite"/>
+<circle cx="874" cy="51" r="3.6" fill="#4E3F58"/>
+<circle cx="874" cy="51" r="3.6" fill="#FF2E88" style="opacity:0;animation:v0 50.4s linear 46.80s infinite"/>
+<line x1="215" y1="318" x2="899" y2="318" stroke="#2E1F38"/>
+<rect x="215" y="318.5" width="684" height="180.5" fill="#0C0812"/>
+<text x="236.0" y="342.0" font-size="11" font-weight="700" text-anchor="start" textLength="138.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8A7590">TERMINAL</tspan><tspan fill="#4E3F58">   ·   </tspan><tspan fill="#4E3F58">output</tspan></text>
+<g style="opacity:0;animation:v0 50.4s linear 0.00s infinite">
+<rect x="215" y="35" width="121" height="33" fill="#100A16"/>
+<rect x="215" y="35" width="121" height="2" fill="#F89820"/>
+<circle cx="236" cy="51" r="4" fill="#F89820"/>
+<text x="248.0" y="55.5" font-size="12.5" font-weight="400" text-anchor="start" textLength="97.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">Hello.java</tspan><tspan fill="#8A7590">  ×</tspan></text>
+<text x="684.0" y="55.5" font-size="12" font-weight="400" text-anchor="end" textLength="72.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F89820">Java </tspan><tspan fill="#8A7590">01/14</tspan></text>
+<text x="236.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 1</tspan></text>
+<g clip-path="url(#c2)"><text x="270.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="168.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">public class </tspan><tspan fill="#FFD38A">Hello</tspan><tspan fill="#8A7590"> {</tspan></text></g>
+<rect x="270.0" y="89.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc4 50.4s linear 0.25s infinite"/>
+<text x="236.0" y="127.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 2</tspan></text>
+<g clip-path="url(#c5)"><text x="270.0" y="127.0" font-size="14" font-weight="400" text-anchor="start" textLength="369.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">    public static void </tspan><tspan fill="#B48CFF">main</tspan><tspan fill="#8A7590">(String[] args) {</tspan></text></g>
+<rect x="270.0" y="114.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc7 50.4s linear 0.57s infinite"/>
+<text x="236.0" y="152.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 3</tspan></text>
+<g clip-path="url(#c8)"><text x="270.0" y="152.0" font-size="14" font-weight="400" text-anchor="start" textLength="369.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">        System.out.</tspan><tspan fill="#B48CFF">println</tspan><tspan fill="#8A7590">(</tspan><tspan fill="#FFC2DD">"Hello, World!"</tspan><tspan fill="#8A7590">);</tspan></text></g>
+<rect x="270.0" y="139.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc10 50.4s linear 1.22s infinite"/>
+<text x="236.0" y="177.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 4</tspan></text>
+<g clip-path="url(#c11)"><text x="270.0" y="177.0" font-size="14" font-weight="400" text-anchor="start" textLength="42.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8A7590">    }</tspan></text></g>
+<rect x="270.0" y="164.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc13 50.4s linear 1.88s infinite"/>
+<text x="236.0" y="202.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 5</tspan></text>
+<g clip-path="url(#c14)"><text x="270.0" y="202.0" font-size="14" font-weight="400" text-anchor="start" textLength="8.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8A7590">}</tspan></text></g>
+<rect x="270.0" y="189.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc16 50.4s linear 2.01s infinite"/>
+<g clip-path="url(#c17)"><text x="236.0" y="374.0" font-size="13" font-weight="400" text-anchor="start" textLength="327.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">dany@lab</tspan><tspan fill="#8A7590">:~$ </tspan><tspan fill="#F3E8EF">javac Hello.java &amp;&amp; java Hello</tspan></text></g>
+<rect x="236.0" y="362.3" width="7.8" height="15.2" fill="#FF2E88" style="opacity:0;animation:lc19 50.4s linear 2.29s infinite"/>
+<g style="opacity:0;animation:v1 50.4s linear 3.31s infinite">
+<g filter="url(#hg)"><text x="236.0" y="424.0" font-size="26" font-weight="800" text-anchor="start" textLength="202.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">Hello, World!</tspan></text></g>
+<text x="456.8" y="420.0" font-size="12.5" font-weight="400" text-anchor="start" textLength="127.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7DFFC4">✓ exit 0</tspan><tspan fill="#8A7590">  ·  java</tspan></text>
+</g>
+</g>
+<g style="opacity:0;animation:v0 50.4s linear 3.60s infinite">
+<rect x="215" y="35" width="106" height="33" fill="#100A16"/>
+<rect x="215" y="35" width="106" height="2" fill="#F7DF1E"/>
+<circle cx="236" cy="51" r="4" fill="#F7DF1E"/>
+<text x="248.0" y="55.5" font-size="12.5" font-weight="400" text-anchor="start" textLength="82.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">hello.js</tspan><tspan fill="#8A7590">  ×</tspan></text>
+<text x="684.0" y="55.5" font-size="12" font-weight="400" text-anchor="end" textLength="115.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F7DF1E">JavaScript </tspan><tspan fill="#8A7590">02/14</tspan></text>
+<text x="236.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 1</tspan></text>
+<g clip-path="url(#c20)"><text x="270.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="243.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">console</tspan><tspan fill="#8A7590">.</tspan><tspan fill="#B48CFF">log</tspan><tspan fill="#8A7590">(</tspan><tspan fill="#FFC2DD">"Hello, World!"</tspan><tspan fill="#8A7590">);</tspan></text></g>
+<rect x="270.0" y="89.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc22 50.4s linear 3.85s infinite"/>
+<g clip-path="url(#c23)"><text x="236.0" y="374.0" font-size="13" font-weight="400" text-anchor="start" textLength="195.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">dany@lab</tspan><tspan fill="#8A7590">:~$ </tspan><tspan fill="#F3E8EF">node hello.js</tspan></text></g>
+<rect x="236.0" y="362.3" width="7.8" height="15.2" fill="#FF2E88" style="opacity:0;animation:lc25 50.4s linear 4.44s infinite"/>
+<g style="opacity:0;animation:v2 50.4s linear 5.15s infinite">
+<g filter="url(#hg)"><text x="236.0" y="424.0" font-size="26" font-weight="800" text-anchor="start" textLength="202.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">Hello, World!</tspan></text></g>
+<text x="456.8" y="420.0" font-size="12.5" font-weight="400" text-anchor="start" textLength="172.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7DFFC4">✓ exit 0</tspan><tspan fill="#8A7590">  ·  javascript</tspan></text>
+</g>
+</g>
+<g style="opacity:0;animation:v0 50.4s linear 7.20s infinite">
+<rect x="215" y="35" width="106" height="33" fill="#100A16"/>
+<rect x="215" y="35" width="106" height="2" fill="#4B8BBE"/>
+<circle cx="236" cy="51" r="4" fill="#4B8BBE"/>
+<text x="248.0" y="55.5" font-size="12.5" font-weight="400" text-anchor="start" textLength="82.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">hello.py</tspan><tspan fill="#8A7590">  ×</tspan></text>
+<text x="684.0" y="55.5" font-size="12" font-weight="400" text-anchor="end" textLength="86.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4B8BBE">Python </tspan><tspan fill="#8A7590">03/14</tspan></text>
+<text x="236.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 1</tspan></text>
+<g clip-path="url(#c26)"><text x="270.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="184.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#B48CFF">print</tspan><tspan fill="#8A7590">(</tspan><tspan fill="#FFC2DD">"Hello, World!"</tspan><tspan fill="#8A7590">)</tspan></text></g>
+<rect x="270.0" y="89.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc28 50.4s linear 7.45s infinite"/>
+<g clip-path="url(#c29)"><text x="236.0" y="374.0" font-size="13" font-weight="400" text-anchor="start" textLength="210.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">dany@lab</tspan><tspan fill="#8A7590">:~$ </tspan><tspan fill="#F3E8EF">python hello.py</tspan></text></g>
+<rect x="236.0" y="362.3" width="7.8" height="15.2" fill="#FF2E88" style="opacity:0;animation:lc31 50.4s linear 7.94s infinite"/>
+<g style="opacity:0;animation:v3 50.4s linear 8.69s infinite">
+<g filter="url(#hg)"><text x="236.0" y="424.0" font-size="26" font-weight="800" text-anchor="start" textLength="202.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">Hello, World!</tspan></text></g>
+<text x="456.8" y="420.0" font-size="12.5" font-weight="400" text-anchor="start" textLength="142.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7DFFC4">✓ exit 0</tspan><tspan fill="#8A7590">  ·  python</tspan></text>
+</g>
+</g>
+<g style="opacity:0;animation:v0 50.4s linear 10.80s infinite">
+<rect x="215" y="35" width="98" height="33" fill="#100A16"/>
+<rect x="215" y="35" width="98" height="2" fill="#A8B9CC"/>
+<circle cx="236" cy="51" r="4" fill="#A8B9CC"/>
+<text x="248.0" y="55.5" font-size="12.5" font-weight="400" text-anchor="start" textLength="75.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">hello.c</tspan><tspan fill="#8A7590">  ×</tspan></text>
+<text x="684.0" y="55.5" font-size="12" font-weight="400" text-anchor="end" textLength="50.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#A8B9CC">C </tspan><tspan fill="#8A7590">04/14</tspan></text>
+<text x="236.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 1</tspan></text>
+<g clip-path="url(#c32)"><text x="270.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="151.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">#include </tspan><tspan fill="#FFC2DD">&lt;stdio.h&gt;</tspan></text></g>
+<rect x="270.0" y="89.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc34 50.4s linear 11.05s infinite"/>
+<text x="236.0" y="127.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 2</tspan></text>
+<text x="236.0" y="152.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 3</tspan></text>
+<g clip-path="url(#c35)"><text x="270.0" y="152.0" font-size="14" font-weight="400" text-anchor="start" textLength="134.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">int </tspan><tspan fill="#B48CFF">main</tspan><tspan fill="#8A7590">(</tspan><tspan fill="#FF2E88">void</tspan><tspan fill="#8A7590">) {</tspan></text></g>
+<rect x="270.0" y="139.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc37 50.4s linear 11.37s infinite"/>
+<text x="236.0" y="177.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 4</tspan></text>
+<g clip-path="url(#c38)"><text x="270.0" y="177.0" font-size="14" font-weight="400" text-anchor="start" textLength="252.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#B48CFF">    printf</tspan><tspan fill="#8A7590">(</tspan><tspan fill="#FFC2DD">"Hello, World!\n"</tspan><tspan fill="#8A7590">);</tspan></text></g>
+<rect x="270.0" y="164.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc40 50.4s linear 11.63s infinite"/>
+<text x="236.0" y="202.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 5</tspan></text>
+<g clip-path="url(#c41)"><text x="270.0" y="202.0" font-size="14" font-weight="400" text-anchor="start" textLength="109.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">    return </tspan><tspan fill="#FFD38A">0</tspan><tspan fill="#8A7590">;</tspan></text></g>
+<rect x="270.0" y="189.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc43 50.4s linear 12.08s infinite"/>
+<text x="236.0" y="227.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 6</tspan></text>
+<g clip-path="url(#c44)"><text x="270.0" y="227.0" font-size="14" font-weight="400" text-anchor="start" textLength="8.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8A7590">}</tspan></text></g>
+<rect x="270.0" y="214.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc46 50.4s linear 12.30s infinite"/>
+<g clip-path="url(#c47)"><text x="236.0" y="374.0" font-size="13" font-weight="400" text-anchor="start" textLength="335.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">dany@lab</tspan><tspan fill="#8A7590">:~$ </tspan><tspan fill="#F3E8EF">gcc hello.c -o hello &amp;&amp; ./hello</tspan></text></g>
+<rect x="236.0" y="362.3" width="7.8" height="15.2" fill="#FF2E88" style="opacity:0;animation:lc49 50.4s linear 12.58s infinite"/>
+<g style="opacity:0;animation:v4 50.4s linear 13.61s infinite">
+<g filter="url(#hg)"><text x="236.0" y="424.0" font-size="26" font-weight="800" text-anchor="start" textLength="202.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">Hello, World!</tspan></text></g>
+<text x="456.8" y="420.0" font-size="12.5" font-weight="400" text-anchor="start" textLength="105.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7DFFC4">✓ exit 0</tspan><tspan fill="#8A7590">  ·  c</tspan></text>
+</g>
+</g>
+<g style="opacity:0;animation:v0 50.4s linear 14.40s infinite">
+<rect x="215" y="35" width="106" height="33" fill="#100A16"/>
+<rect x="215" y="35" width="106" height="2" fill="#3178C6"/>
+<circle cx="236" cy="51" r="4" fill="#3178C6"/>
+<text x="248.0" y="55.5" font-size="12.5" font-weight="400" text-anchor="start" textLength="82.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">hello.ts</tspan><tspan fill="#8A7590">  ×</tspan></text>
+<text x="684.0" y="55.5" font-size="12" font-weight="400" text-anchor="end" textLength="115.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#3178C6">TypeScript </tspan><tspan fill="#8A7590">05/14</tspan></text>
+<text x="236.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 1</tspan></text>
+<g clip-path="url(#c50)"><text x="270.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="344.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">const </tspan><tspan fill="#F3E8EF">greeting</tspan><tspan fill="#8A7590">: </tspan><tspan fill="#FFD38A">string</tspan><tspan fill="#8A7590"> = </tspan><tspan fill="#FFC2DD">"Hello, World!"</tspan><tspan fill="#8A7590">;</tspan></text></g>
+<rect x="270.0" y="89.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc52 50.4s linear 14.65s infinite"/>
+<text x="236.0" y="127.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 2</tspan></text>
+<g clip-path="url(#c53)"><text x="270.0" y="127.0" font-size="14" font-weight="400" text-anchor="start" textLength="184.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">console</tspan><tspan fill="#8A7590">.</tspan><tspan fill="#B48CFF">log</tspan><tspan fill="#8A7590">(greeting);</tspan></text></g>
+<rect x="270.0" y="114.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc55 50.4s linear 15.27s infinite"/>
+<g clip-path="url(#c56)"><text x="236.0" y="374.0" font-size="13" font-weight="400" text-anchor="start" textLength="218.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">dany@lab</tspan><tspan fill="#8A7590">:~$ </tspan><tspan fill="#F3E8EF">npx tsx hello.ts</tspan></text></g>
+<rect x="236.0" y="362.3" width="7.8" height="15.2" fill="#FF2E88" style="opacity:0;animation:lc58 50.4s linear 15.76s infinite"/>
+<g style="opacity:0;animation:v5 50.4s linear 16.52s infinite">
+<g filter="url(#hg)"><text x="236.0" y="424.0" font-size="26" font-weight="800" text-anchor="start" textLength="202.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">Hello, World!</tspan></text></g>
+<text x="456.8" y="420.0" font-size="12.5" font-weight="400" text-anchor="start" textLength="172.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7DFFC4">✓ exit 0</tspan><tspan fill="#8A7590">  ·  typescript</tspan></text>
+</g>
+</g>
+<g style="opacity:0;animation:v0 50.4s linear 18.00s infinite">
+<rect x="215" y="35" width="114" height="33" fill="#100A16"/>
+<rect x="215" y="35" width="114" height="2" fill="#659AD2"/>
+<circle cx="236" cy="51" r="4" fill="#659AD2"/>
+<text x="248.0" y="55.5" font-size="12.5" font-weight="400" text-anchor="start" textLength="90.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">hello.cpp</tspan><tspan fill="#8A7590">  ×</tspan></text>
+<text x="684.0" y="55.5" font-size="12" font-weight="400" text-anchor="end" textLength="64.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#659AD2">C++ </tspan><tspan fill="#8A7590">06/14</tspan></text>
+<text x="236.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 1</tspan></text>
+<g clip-path="url(#c59)"><text x="270.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="159.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">#include </tspan><tspan fill="#FFC2DD">&lt;iostream&gt;</tspan></text></g>
+<rect x="270.0" y="89.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc61 50.4s linear 18.25s infinite"/>
+<text x="236.0" y="127.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 2</tspan></text>
+<text x="236.0" y="152.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 3</tspan></text>
+<g clip-path="url(#c62)"><text x="270.0" y="152.0" font-size="14" font-weight="400" text-anchor="start" textLength="100.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">int </tspan><tspan fill="#B48CFF">main</tspan><tspan fill="#8A7590">() {</tspan></text></g>
+<rect x="270.0" y="139.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc64 50.4s linear 18.58s infinite"/>
+<text x="236.0" y="177.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 4</tspan></text>
+<g clip-path="url(#c65)"><text x="270.0" y="177.0" font-size="14" font-weight="400" text-anchor="start" textLength="386.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">    std::cout </tspan><tspan fill="#8A7590">&lt;&lt; </tspan><tspan fill="#FFC2DD">"Hello, World!"</tspan><tspan fill="#8A7590"> &lt;&lt; </tspan><tspan fill="#F3E8EF">std::endl</tspan><tspan fill="#8A7590">;</tspan></text></g>
+<rect x="270.0" y="164.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc67 50.4s linear 18.78s infinite"/>
+<text x="236.0" y="202.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 5</tspan></text>
+<g clip-path="url(#c68)"><text x="270.0" y="202.0" font-size="14" font-weight="400" text-anchor="start" textLength="109.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">    return </tspan><tspan fill="#FFD38A">0</tspan><tspan fill="#8A7590">;</tspan></text></g>
+<rect x="270.0" y="189.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc70 50.4s linear 19.47s infinite"/>
+<text x="236.0" y="227.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 6</tspan></text>
+<g clip-path="url(#c71)"><text x="270.0" y="227.0" font-size="14" font-weight="400" text-anchor="start" textLength="8.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8A7590">}</tspan></text></g>
+<rect x="270.0" y="214.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc73 50.4s linear 19.69s infinite"/>
+<g clip-path="url(#c74)"><text x="236.0" y="374.0" font-size="13" font-weight="400" text-anchor="start" textLength="351.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">dany@lab</tspan><tspan fill="#8A7590">:~$ </tspan><tspan fill="#F3E8EF">g++ hello.cpp -o hello &amp;&amp; ./hello</tspan></text></g>
+<rect x="236.0" y="362.3" width="7.8" height="15.2" fill="#FF2E88" style="opacity:0;animation:lc76 50.4s linear 19.97s infinite"/>
+<g style="opacity:0;animation:v6 50.4s linear 21.03s infinite">
+<g filter="url(#hg)"><text x="236.0" y="424.0" font-size="26" font-weight="800" text-anchor="start" textLength="202.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">Hello, World!</tspan></text></g>
+<text x="456.8" y="420.0" font-size="12.5" font-weight="400" text-anchor="start" textLength="120.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7DFFC4">✓ exit 0</tspan><tspan fill="#8A7590">  ·  c++</tspan></text>
+</g>
+</g>
+<g style="opacity:0;animation:v0 50.4s linear 21.60s infinite">
+<rect x="215" y="35" width="114" height="33" fill="#100A16"/>
+<rect x="215" y="35" width="114" height="2" fill="#336791"/>
+<circle cx="236" cy="51" r="4" fill="#336791"/>
+<text x="248.0" y="55.5" font-size="12.5" font-weight="400" text-anchor="start" textLength="90.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">hello.sql</tspan><tspan fill="#8A7590">  ×</tspan></text>
+<text x="684.0" y="55.5" font-size="12" font-weight="400" text-anchor="end" textLength="64.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#336791">SQL </tspan><tspan fill="#8A7590">07/14</tspan></text>
+<text x="236.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 1</tspan></text>
+<g clip-path="url(#c77)"><text x="270.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="294.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">SELECT </tspan><tspan fill="#FFC2DD">'Hello, World!'</tspan><tspan fill="#FF2E88"> AS </tspan><tspan fill="#F3E8EF">greeting</tspan><tspan fill="#8A7590">;</tspan></text></g>
+<rect x="270.0" y="89.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc79 50.4s linear 21.85s infinite"/>
+<g clip-path="url(#c80)"><text x="236.0" y="374.0" font-size="13" font-weight="400" text-anchor="start" textLength="226.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">dany@lab</tspan><tspan fill="#8A7590">:~$ </tspan><tspan fill="#F3E8EF">psql -f hello.sql</tspan></text></g>
+<rect x="236.0" y="362.3" width="7.8" height="15.2" fill="#FF2E88" style="opacity:0;animation:lc82 50.4s linear 22.53s infinite"/>
+<g style="opacity:0;animation:v7 50.4s linear 23.31s infinite">
+<g filter="url(#hg)"><text x="236.0" y="424.0" font-size="26" font-weight="800" text-anchor="start" textLength="202.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">Hello, World!</tspan></text></g>
+<text x="456.8" y="420.0" font-size="12.5" font-weight="400" text-anchor="start" textLength="120.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7DFFC4">✓ exit 0</tspan><tspan fill="#8A7590">  ·  sql</tspan></text>
+</g>
+</g>
+<g style="opacity:0;animation:v0 50.4s linear 25.20s infinite">
+<rect x="215" y="35" width="196" height="33" fill="#100A16"/>
+<rect x="215" y="35" width="196" height="2" fill="#6DB33F"/>
+<circle cx="236" cy="51" r="4" fill="#6DB33F"/>
+<text x="248.0" y="55.5" font-size="12.5" font-weight="400" text-anchor="start" textLength="172.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">HelloController.java</tspan><tspan fill="#8A7590">  ×</tspan></text>
+<text x="684.0" y="55.5" font-size="12" font-weight="400" text-anchor="end" textLength="122.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#6DB33F">Spring Boot </tspan><tspan fill="#8A7590">08/14</tspan></text>
+<text x="236.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 1</tspan></text>
+<g clip-path="url(#c83)"><text x="270.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="126.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FFD38A">@RestController</tspan></text></g>
+<rect x="270.0" y="89.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc85 50.4s linear 25.45s infinite"/>
+<text x="236.0" y="127.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 2</tspan></text>
+<g clip-path="url(#c86)"><text x="270.0" y="127.0" font-size="14" font-weight="400" text-anchor="start" textLength="252.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">public class </tspan><tspan fill="#FFD38A">HelloController</tspan><tspan fill="#8A7590"> {</tspan></text></g>
+<rect x="270.0" y="114.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc88 50.4s linear 25.69s infinite"/>
+<text x="236.0" y="152.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 3</tspan></text>
+<g clip-path="url(#c89)"><text x="270.0" y="152.0" font-size="14" font-weight="400" text-anchor="start" textLength="210.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FFD38A">    @GetMapping</tspan><tspan fill="#8A7590">(</tspan><tspan fill="#FFC2DD">"/hello"</tspan><tspan fill="#8A7590">)</tspan></text></g>
+<rect x="270.0" y="139.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc91 50.4s linear 26.15s infinite"/>
+<text x="236.0" y="177.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 4</tspan></text>
+<g clip-path="url(#c92)"><text x="270.0" y="177.0" font-size="14" font-weight="400" text-anchor="start" textLength="226.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">    public </tspan><tspan fill="#FFD38A">String </tspan><tspan fill="#B48CFF">hello</tspan><tspan fill="#8A7590">() {</tspan></text></g>
+<rect x="270.0" y="164.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc94 50.4s linear 26.54s infinite"/>
+<text x="236.0" y="202.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 5</tspan></text>
+<g clip-path="url(#c95)"><text x="270.0" y="202.0" font-size="14" font-weight="400" text-anchor="start" textLength="260.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">        return </tspan><tspan fill="#FFC2DD">"Hello, World!"</tspan><tspan fill="#8A7590">;</tspan></text></g>
+<rect x="270.0" y="189.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc97 50.4s linear 26.96s infinite"/>
+<text x="236.0" y="227.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 6</tspan></text>
+<g clip-path="url(#c98)"><text x="270.0" y="227.0" font-size="14" font-weight="400" text-anchor="start" textLength="42.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8A7590">    }</tspan></text></g>
+<rect x="270.0" y="214.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc100 50.4s linear 27.43s infinite"/>
+<text x="236.0" y="252.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 7</tspan></text>
+<g clip-path="url(#c101)"><text x="270.0" y="252.0" font-size="14" font-weight="400" text-anchor="start" textLength="8.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8A7590">}</tspan></text></g>
+<rect x="270.0" y="239.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc103 50.4s linear 27.56s infinite"/>
+<g clip-path="url(#c104)"><text x="236.0" y="374.0" font-size="13" font-weight="400" text-anchor="start" textLength="288.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">dany@lab</tspan><tspan fill="#8A7590">:~$ </tspan><tspan fill="#F3E8EF">curl localhost:8080/hello</tspan></text></g>
+<rect x="236.0" y="362.3" width="7.8" height="15.2" fill="#FF2E88" style="opacity:0;animation:lc106 50.4s linear 27.84s infinite"/>
+<g style="opacity:0;animation:v8 50.4s linear 28.76s infinite">
+<g filter="url(#hg)"><text x="236.0" y="424.0" font-size="26" font-weight="800" text-anchor="start" textLength="202.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">Hello, World!</tspan></text></g>
+<text x="456.8" y="420.0" font-size="12.5" font-weight="400" text-anchor="start" textLength="180.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7DFFC4">✓ exit 0</tspan><tspan fill="#8A7590">  ·  spring boot</tspan></text>
+</g>
+</g>
+<g style="opacity:0;animation:v0 50.4s linear 28.80s infinite">
+<rect x="215" y="35" width="106" height="33" fill="#100A16"/>
+<rect x="215" y="35" width="106" height="2" fill="#00ADD8"/>
+<circle cx="236" cy="51" r="4" fill="#00ADD8"/>
+<text x="248.0" y="55.5" font-size="12.5" font-weight="400" text-anchor="start" textLength="82.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">hello.go</tspan><tspan fill="#8A7590">  ×</tspan></text>
+<text x="684.0" y="55.5" font-size="12" font-weight="400" text-anchor="end" textLength="57.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#00ADD8">Go </tspan><tspan fill="#8A7590">09/14</tspan></text>
+<text x="236.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 1</tspan></text>
+<g clip-path="url(#c107)"><text x="270.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="100.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">package </tspan><tspan fill="#F3E8EF">main</tspan></text></g>
+<rect x="270.0" y="89.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc109 50.4s linear 29.05s infinite"/>
+<text x="236.0" y="127.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 2</tspan></text>
+<text x="236.0" y="152.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 3</tspan></text>
+<g clip-path="url(#c110)"><text x="270.0" y="152.0" font-size="14" font-weight="400" text-anchor="start" textLength="100.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">import </tspan><tspan fill="#FFC2DD">"fmt"</tspan></text></g>
+<rect x="270.0" y="139.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc112 50.4s linear 29.28s infinite"/>
+<text x="236.0" y="177.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 4</tspan></text>
+<text x="236.0" y="202.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 5</tspan></text>
+<g clip-path="url(#c113)"><text x="270.0" y="202.0" font-size="14" font-weight="400" text-anchor="start" textLength="109.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">func </tspan><tspan fill="#B48CFF">main</tspan><tspan fill="#8A7590">() {</tspan></text></g>
+<rect x="270.0" y="189.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc115 50.4s linear 29.51s infinite"/>
+<text x="236.0" y="227.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 6</tspan></text>
+<g clip-path="url(#c116)"><text x="270.0" y="227.0" font-size="14" font-weight="400" text-anchor="start" textLength="268.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">    fmt.</tspan><tspan fill="#B48CFF">Println</tspan><tspan fill="#8A7590">(</tspan><tspan fill="#FFC2DD">"Hello, World!"</tspan><tspan fill="#8A7590">)</tspan></text></g>
+<rect x="270.0" y="214.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc118 50.4s linear 29.73s infinite"/>
+<text x="236.0" y="252.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 7</tspan></text>
+<g clip-path="url(#c119)"><text x="270.0" y="252.0" font-size="14" font-weight="400" text-anchor="start" textLength="8.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8A7590">}</tspan></text></g>
+<rect x="270.0" y="239.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc121 50.4s linear 30.22s infinite"/>
+<g clip-path="url(#c122)"><text x="236.0" y="374.0" font-size="13" font-weight="400" text-anchor="start" textLength="210.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">dany@lab</tspan><tspan fill="#8A7590">:~$ </tspan><tspan fill="#F3E8EF">go run hello.go</tspan></text></g>
+<rect x="236.0" y="362.3" width="7.8" height="15.2" fill="#FF2E88" style="opacity:0;animation:lc124 50.4s linear 30.50s infinite"/>
+<g style="opacity:0;animation:v9 50.4s linear 31.24s infinite">
+<g filter="url(#hg)"><text x="236.0" y="424.0" font-size="26" font-weight="800" text-anchor="start" textLength="202.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">Hello, World!</tspan></text></g>
+<text x="456.8" y="420.0" font-size="12.5" font-weight="400" text-anchor="start" textLength="112.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7DFFC4">✓ exit 0</tspan><tspan fill="#8A7590">  ·  go</tspan></text>
+</g>
+</g>
+<g style="opacity:0;animation:v0 50.4s linear 32.40s infinite">
+<rect x="215" y="35" width="114" height="33" fill="#100A16"/>
+<rect x="215" y="35" width="114" height="2" fill="#61DAFB"/>
+<circle cx="236" cy="51" r="4" fill="#61DAFB"/>
+<text x="248.0" y="55.5" font-size="12.5" font-weight="400" text-anchor="start" textLength="90.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">Hello.jsx</tspan><tspan fill="#8A7590">  ×</tspan></text>
+<text x="684.0" y="55.5" font-size="12" font-weight="400" text-anchor="end" textLength="79.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#61DAFB">React </tspan><tspan fill="#8A7590">10/14</tspan></text>
+<text x="236.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 1</tspan></text>
+<g clip-path="url(#c125)"><text x="270.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="277.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">export default function </tspan><tspan fill="#B48CFF">Hello</tspan><tspan fill="#8A7590">() {</tspan></text></g>
+<rect x="270.0" y="89.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc127 50.4s linear 32.65s infinite"/>
+<text x="236.0" y="127.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 2</tspan></text>
+<g clip-path="url(#c128)"><text x="270.0" y="127.0" font-size="14" font-weight="400" text-anchor="start" textLength="268.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">  return </tspan><tspan fill="#B48CFF">&lt;h1&gt;</tspan><tspan fill="#FFC2DD">Hello, World!</tspan><tspan fill="#B48CFF">&lt;/h1&gt;</tspan><tspan fill="#8A7590">;</tspan></text></g>
+<rect x="270.0" y="114.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc130 50.4s linear 33.15s infinite"/>
+<text x="236.0" y="152.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 3</tspan></text>
+<g clip-path="url(#c131)"><text x="270.0" y="152.0" font-size="14" font-weight="400" text-anchor="start" textLength="8.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8A7590">}</tspan></text></g>
+<rect x="270.0" y="139.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc133 50.4s linear 33.64s infinite"/>
+<g clip-path="url(#c134)"><text x="236.0" y="374.0" font-size="13" font-weight="400" text-anchor="start" textLength="179.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">dany@lab</tspan><tspan fill="#8A7590">:~$ </tspan><tspan fill="#F3E8EF">npm run dev</tspan></text></g>
+<rect x="236.0" y="362.3" width="7.8" height="15.2" fill="#FF2E88" style="opacity:0;animation:lc136 50.4s linear 33.92s infinite"/>
+<g style="opacity:0;animation:v10 50.4s linear 34.59s infinite">
+<g filter="url(#hg)"><text x="236.0" y="424.0" font-size="26" font-weight="800" text-anchor="start" textLength="202.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">Hello, World!</tspan></text></g>
+<text x="456.8" y="420.0" font-size="12.5" font-weight="400" text-anchor="start" textLength="135.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7DFFC4">✓ exit 0</tspan><tspan fill="#8A7590">  ·  react</tspan></text>
+</g>
+</g>
+<g style="opacity:0;animation:v0 50.4s linear 36.00s infinite">
+<rect x="215" y="35" width="106" height="33" fill="#100A16"/>
+<rect x="215" y="35" width="106" height="2" fill="#9B4F96"/>
+<circle cx="236" cy="51" r="4" fill="#9B4F96"/>
+<text x="248.0" y="55.5" font-size="12.5" font-weight="400" text-anchor="start" textLength="82.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">Hello.cs</tspan><tspan fill="#8A7590">  ×</tspan></text>
+<text x="684.0" y="55.5" font-size="12" font-weight="400" text-anchor="end" textLength="57.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#9B4F96">C# </tspan><tspan fill="#8A7590">11/14</tspan></text>
+<text x="236.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 1</tspan></text>
+<g clip-path="url(#c137)"><text x="270.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="294.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">Console</tspan><tspan fill="#8A7590">.</tspan><tspan fill="#B48CFF">WriteLine</tspan><tspan fill="#8A7590">(</tspan><tspan fill="#FFC2DD">"Hello, World!"</tspan><tspan fill="#8A7590">);</tspan></text></g>
+<rect x="270.0" y="89.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc139 50.4s linear 36.25s infinite"/>
+<g clip-path="url(#c140)"><text x="236.0" y="374.0" font-size="13" font-weight="400" text-anchor="start" textLength="171.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">dany@lab</tspan><tspan fill="#8A7590">:~$ </tspan><tspan fill="#F3E8EF">dotnet run</tspan></text></g>
+<rect x="236.0" y="362.3" width="7.8" height="15.2" fill="#FF2E88" style="opacity:0;animation:lc142 50.4s linear 36.93s infinite"/>
+<g style="opacity:0;animation:v11 50.4s linear 37.58s infinite">
+<g filter="url(#hg)"><text x="236.0" y="424.0" font-size="26" font-weight="800" text-anchor="start" textLength="202.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">Hello, World!</tspan></text></g>
+<text x="456.8" y="420.0" font-size="12.5" font-weight="400" text-anchor="start" textLength="112.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7DFFC4">✓ exit 0</tspan><tspan fill="#8A7590">  ·  c#</tspan></text>
+</g>
+</g>
+<g style="opacity:0;animation:v0 50.4s linear 39.60s infinite">
+<rect x="215" y="35" width="98" height="33" fill="#100A16"/>
+<rect x="215" y="35" width="98" height="2" fill="#DEA584"/>
+<circle cx="236" cy="51" r="4" fill="#DEA584"/>
+<text x="248.0" y="55.5" font-size="12.5" font-weight="400" text-anchor="start" textLength="75.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">main.rs</tspan><tspan fill="#8A7590">  ×</tspan></text>
+<text x="684.0" y="55.5" font-size="12" font-weight="400" text-anchor="end" textLength="72.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#DEA584">Rust </tspan><tspan fill="#8A7590">12/14</tspan></text>
+<text x="236.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 1</tspan></text>
+<g clip-path="url(#c143)"><text x="270.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="92.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">fn </tspan><tspan fill="#B48CFF">main</tspan><tspan fill="#8A7590">() {</tspan></text></g>
+<rect x="270.0" y="89.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc145 50.4s linear 39.85s infinite"/>
+<text x="236.0" y="127.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 2</tspan></text>
+<g clip-path="url(#c146)"><text x="270.0" y="127.0" font-size="14" font-weight="400" text-anchor="start" textLength="252.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#B48CFF">    println!</tspan><tspan fill="#8A7590">(</tspan><tspan fill="#FFC2DD">"Hello, World!"</tspan><tspan fill="#8A7590">);</tspan></text></g>
+<rect x="270.0" y="114.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc148 50.4s linear 40.04s infinite"/>
+<text x="236.0" y="152.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 3</tspan></text>
+<g clip-path="url(#c149)"><text x="270.0" y="152.0" font-size="14" font-weight="400" text-anchor="start" textLength="8.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8A7590">}</tspan></text></g>
+<rect x="270.0" y="139.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc151 50.4s linear 40.50s infinite"/>
+<g clip-path="url(#c152)"><text x="236.0" y="374.0" font-size="13" font-weight="400" text-anchor="start" textLength="163.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">dany@lab</tspan><tspan fill="#8A7590">:~$ </tspan><tspan fill="#F3E8EF">cargo run</tspan></text></g>
+<rect x="236.0" y="362.3" width="7.8" height="15.2" fill="#FF2E88" style="opacity:0;animation:lc154 50.4s linear 40.78s infinite"/>
+<g style="opacity:0;animation:v12 50.4s linear 41.41s infinite">
+<g filter="url(#hg)"><text x="236.0" y="424.0" font-size="26" font-weight="800" text-anchor="start" textLength="202.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">Hello, World!</tspan></text></g>
+<text x="456.8" y="420.0" font-size="12.5" font-weight="400" text-anchor="start" textLength="127.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7DFFC4">✓ exit 0</tspan><tspan fill="#8A7590">  ·  rust</tspan></text>
+</g>
+</g>
+<g style="opacity:0;animation:v0 50.4s linear 43.20s infinite">
+<rect x="215" y="35" width="181" height="33" fill="#100A16"/>
+<rect x="215" y="35" width="181" height="2" fill="#DD0031"/>
+<circle cx="236" cy="51" r="4" fill="#DD0031"/>
+<text x="248.0" y="55.5" font-size="12.5" font-weight="400" text-anchor="start" textLength="157.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">hello.component.ts</tspan><tspan fill="#8A7590">  ×</tspan></text>
+<text x="684.0" y="55.5" font-size="12" font-weight="400" text-anchor="end" textLength="93.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#DD0031">Angular </tspan><tspan fill="#8A7590">13/14</tspan></text>
+<text x="236.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 1</tspan></text>
+<g clip-path="url(#c155)"><text x="270.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="100.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FFD38A">@Component</tspan><tspan fill="#8A7590">({</tspan></text></g>
+<rect x="270.0" y="89.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc157 50.4s linear 43.45s infinite"/>
+<text x="236.0" y="127.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 2</tspan></text>
+<g clip-path="url(#c158)"><text x="270.0" y="127.0" font-size="14" font-weight="400" text-anchor="start" textLength="201.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">  selector: </tspan><tspan fill="#FFC2DD">'app-hello'</tspan><tspan fill="#8A7590">,</tspan></text></g>
+<rect x="270.0" y="114.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc160 50.4s linear 43.65s infinite"/>
+<text x="236.0" y="152.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 3</tspan></text>
+<g clip-path="url(#c161)"><text x="270.0" y="152.0" font-size="14" font-weight="400" text-anchor="start" textLength="302.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">  template: </tspan><tspan fill="#FFC2DD">`&lt;h1&gt;Hello, World!&lt;/h1&gt;`</tspan></text></g>
+<rect x="270.0" y="139.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc163 50.4s linear 44.02s infinite"/>
+<text x="236.0" y="177.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 4</tspan></text>
+<g clip-path="url(#c164)"><text x="270.0" y="177.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8A7590">})</tspan></text></g>
+<rect x="270.0" y="164.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc166 50.4s linear 44.57s infinite"/>
+<text x="236.0" y="202.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 5</tspan></text>
+<g clip-path="url(#c167)"><text x="270.0" y="202.0" font-size="14" font-weight="400" text-anchor="start" textLength="252.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">export class </tspan><tspan fill="#FFD38A">HelloComponent</tspan><tspan fill="#8A7590"> {}</tspan></text></g>
+<rect x="270.0" y="189.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc169 50.4s linear 44.70s infinite"/>
+<g clip-path="url(#c170)"><text x="236.0" y="374.0" font-size="13" font-weight="400" text-anchor="start" textLength="156.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">dany@lab</tspan><tspan fill="#8A7590">:~$ </tspan><tspan fill="#F3E8EF">ng serve</tspan></text></g>
+<rect x="236.0" y="362.3" width="7.8" height="15.2" fill="#FF2E88" style="opacity:0;animation:lc172 50.4s linear 45.31s infinite"/>
+<g style="opacity:0;animation:v13 50.4s linear 45.92s infinite">
+<g filter="url(#hg)"><text x="236.0" y="424.0" font-size="26" font-weight="800" text-anchor="start" textLength="202.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">Hello, World!</tspan></text></g>
+<text x="456.8" y="420.0" font-size="12.5" font-weight="400" text-anchor="start" textLength="150.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7DFFC4">✓ exit 0</tspan><tspan fill="#8A7590">  ·  angular</tspan></text>
+</g>
+</g>
+<g style="opacity:0;animation:v0 50.4s linear 46.80s infinite">
+<rect x="215" y="35" width="106" height="33" fill="#100A16"/>
+<rect x="215" y="35" width="106" height="2" fill="#89E051"/>
+<circle cx="236" cy="51" r="4" fill="#89E051"/>
+<text x="248.0" y="55.5" font-size="12.5" font-weight="400" text-anchor="start" textLength="82.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">hello.sh</tspan><tspan fill="#8A7590">  ×</tspan></text>
+<text x="684.0" y="55.5" font-size="12" font-weight="400" text-anchor="end" textLength="72.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#89E051">Bash </tspan><tspan fill="#8A7590">14/14</tspan></text>
+<text x="236.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 1</tspan></text>
+<g clip-path="url(#c173)"><text x="270.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" textLength="159.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58">#!/usr/bin/env bash</tspan></text></g>
+<rect x="270.0" y="89.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc175 50.4s linear 47.05s infinite"/>
+<text x="236.0" y="127.0" font-size="14" font-weight="400" text-anchor="start" textLength="16.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58"> 2</tspan></text>
+<g clip-path="url(#c176)"><text x="270.0" y="127.0" font-size="14" font-weight="400" text-anchor="start" textLength="168.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#B48CFF">echo </tspan><tspan fill="#FFC2DD">"Hello, World!"</tspan></text></g>
+<rect x="270.0" y="114.3" width="8.4" height="16.5" fill="#FF2E88" style="opacity:0;animation:lc178 50.4s linear 47.35s infinite"/>
+<g clip-path="url(#c179)"><text x="236.0" y="374.0" font-size="13" font-weight="400" text-anchor="start" textLength="195.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">dany@lab</tspan><tspan fill="#8A7590">:~$ </tspan><tspan fill="#F3E8EF">bash hello.sh</tspan></text></g>
+<rect x="236.0" y="362.3" width="7.8" height="15.2" fill="#FF2E88" style="opacity:0;animation:lc181 50.4s linear 47.82s infinite"/>
+<g style="opacity:0;animation:v14 50.4s linear 48.52s infinite">
+<g filter="url(#hg)"><text x="236.0" y="424.0" font-size="26" font-weight="800" text-anchor="start" textLength="202.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">Hello, World!</tspan></text></g>
+<text x="456.8" y="420.0" font-size="12.5" font-weight="400" text-anchor="start" textLength="127.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7DFFC4">✓ exit 0</tspan><tspan fill="#8A7590">  ·  bash</tspan></text>
+</g>
+</g>
+<text x="878.0" y="482.0" font-size="11.5" font-weight="400" text-anchor="end" textLength="303.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58">mesma frase · </tspan><tspan fill="#FF7AB6">14 sintaxes</tspan><tspan fill="#4E3F58"> · zero bugs (hoje)</tspan></text>
+<rect x="1" y="35" width="898" height="464" fill="url(#sl182)" pointer-events="none"/>
+</svg>

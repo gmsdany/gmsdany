@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="54" viewBox="0 0 900 54" role="img" aria-label="0x05 · ls ~/stack — o que estou usando e estudando">
+<title>0x05 · ls ~/stack — o que estou usando e estudando</title>
+<defs>
+</defs>
+<style>
+
+text{font-family:'JetBrains Mono','Fira Code','Cascadia Code','SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace;}
+@keyframes on{to{opacity:1}}
+@keyframes off{to{opacity:0}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.hide{opacity:0}
+
+
+.cur{animation:blink 1.1s steps(1) infinite}
+.sweep{animation:sweep 6s ease-in-out 1.6s infinite}
+@keyframes sweep{0%{transform:translateX(-120px)}60%,100%{transform:translateX(900px)}}
+
+</style>
+<text x="2.0" y="33.0" font-size="15" font-weight="800" text-anchor="start" textLength="36.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF2E88">0x05</tspan></text>
+<text x="59.0" y="33.0" font-size="17" font-weight="700" text-anchor="start" textLength="122.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#9C7FA8">&gt; </tspan><tspan fill="#FF7AB6">ls ~/stack</tspan></text>
+<rect x="187.4" y="19" width="10.2" height="18" fill="#FF2E88" class="cur" style="animation-delay:0.68s"/>
+<text x="898.0" y="32.0" font-size="12" font-weight="400" text-anchor="end" textLength="237.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#9C7FA8">// o que estou usando e estudando</tspan></text>
+<line x1="213.6" y1="27.5" x2="646.4" y2="27.5" stroke="#9C7FA8" stroke-opacity=".45" stroke-dasharray="2 5"/>
+<rect x="0" y="51" width="900" height="1" fill="#9C7FA8" opacity=".25"/>
+<rect x="0" y="51" width="120" height="1.5" fill="#FF2E88" class="sweep"/>
+</svg>

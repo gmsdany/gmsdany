@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="372" viewBox="0 0 900 372" role="img" aria-label="git log da trajetória da Dany">
+<title>git log da trajetória da Dany</title>
+<defs>
+<linearGradient id="wg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF2E88" stop-opacity=".9"/><stop offset=".45" stop-color="#2E1F38"/><stop offset="1" stop-color="#B48CFF" stop-opacity=".7"/></linearGradient>
+<clipPath id="c2"><rect x="-373.8" y="47.3" width="399.8" height="21.2" style="animation:ty3 1.50s steps(51,end) 0.30s forwards"/></clipPath>
+<clipPath id="c4"><rect x="-132.0" y="333.3" width="158.0" height="21.2" style="animation:ty5 0.59s steps(20,end) 5.00s forwards"/></clipPath>
+<pattern id="sl6" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" opacity=".025"/></pattern>
+</defs>
+<style>
+
+text{font-family:'JetBrains Mono','Fira Code','Cascadia Code','SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace;}
+@keyframes on{to{opacity:1}}
+@keyframes off{to{opacity:0}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.hide{opacity:0}
+
+
+@keyframes draw{to{stroke-dashoffset:0}}
+.pulse{opacity:0;transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}
+@keyframes pulse{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(2.6)}}
+
+@keyframes ty3{to{transform:translateX(397.8px)}}
+@keyframes ty5{to{transform:translateX(156.0px)}}
+</style>
+<rect x="0.5" y="0.5" width="899" height="371" rx="14" fill="#100A16" stroke="url(#wg1)" stroke-width="1.2"/>
+<path d="M14 0.5H886a13.5 13.5 0 0 1 13.5 13.5V34H0.5V14a13.5 13.5 0 0 1 13.5-13.5z" fill="#160F1E"/>
+<line x1="1" y1="34.5" x2="899" y2="34.5" stroke="#2E1F38"/>
+<circle cx="22" cy="17.5" r="5.5" fill="#FF2E88"/>
+<circle cx="40" cy="17.5" r="5.5" fill="#B48CFF"/>
+<circle cx="58" cy="17.5" r="5.5" fill="#4E3F58"/>
+<text x="450.0" y="22.0" font-size="12" font-weight="400" text-anchor="middle" textLength="201.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8A7590">~/carreira — git log --graph</tspan></text>
+<g clip-path="url(#c2)"><text x="26.0" y="62.0" font-size="13" font-weight="400" text-anchor="start" textLength="397.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">dany@os</tspan><tspan fill="#8A7590">:~/carreira$ </tspan><tspan fill="#F3E8EF">git log --graph --oneline --all</tspan></text></g>
+<rect x="26.0" y="50.3" width="7.8" height="15.2" fill="#FF2E88" style="opacity:0;animation:ty3 1.50s steps(51,end) 0.30s forwards,on .01s linear 0.30s forwards,off .01s linear 1.85s forwards"/>
+<path d="M52 308V172" stroke="#FF2E88" stroke-width="2.4" fill="none" stroke-dasharray="136" stroke-dashoffset="136" style="animation:draw 2.2s ease-out 1.2s forwards"/>
+<path d="M52 172C52 154 82 158 82 142V138" stroke="#B48CFF" stroke-width="1.8" fill="none" stroke-dasharray="4 5" style="opacity:0;animation:on 0.5s linear 3.60s forwards"/>
+<path d="M52 172C52 154 82 158 82 142V104" stroke="#B48CFF" stroke-width="1.8" fill="none" stroke-dasharray="4 5" style="opacity:0;animation:on 0.5s linear 3.95s forwards"/>
+<circle cx="52" cy="308" r="5.5" fill="#100A16" stroke="#FF2E88" stroke-width="2.4" style="opacity:0;animation:on 0.2s linear 1.20s forwards"/>
+<g style="opacity:0;animation:on 0.3s linear 1.25s forwards"><text x="118.0" y="312.5" font-size="13.5" font-weight="400" text-anchor="start" textLength="210.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58">0000001  </tspan><tspan fill="#FF2E88">init: </tspan><tspan fill="#F3E8EF">curiosidade</tspan></text></g>
+<circle cx="52" cy="274" r="5.5" fill="#100A16" stroke="#FF2E88" stroke-width="2.4" style="opacity:0;animation:on 0.2s linear 1.70s forwards"/>
+<g style="opacity:0;animation:on 0.3s linear 1.75s forwards"><text x="118.0" y="278.5" font-size="13.5" font-weight="400" text-anchor="start" textLength="445.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58">51b0f3e  </tspan><tspan fill="#FF2E88">feat: </tspan><tspan fill="#F3E8EF">Ciência da Computação @ Doctum Caratinga</tspan></text></g>
+<circle cx="52" cy="240" r="5.5" fill="#100A16" stroke="#FF2E88" stroke-width="2.4" style="opacity:0;animation:on 0.2s linear 2.20s forwards"/>
+<g style="opacity:0;animation:on 0.3s linear 2.25s forwards"><text x="118.0" y="244.5" font-size="13.5" font-weight="400" text-anchor="start" textLength="291.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58">9c2e7d4  </tspan><tspan fill="#FF2E88">feat: </tspan><tspan fill="#F3E8EF">Crescer Level 2 @ CWI</tspan></text></g>
+<circle cx="52" cy="206" r="5.5" fill="#100A16" stroke="#FF2E88" stroke-width="2.4" style="opacity:0;animation:on 0.2s linear 2.70s forwards"/>
+<g style="opacity:0;animation:on 0.3s linear 2.75s forwards"><text x="118.0" y="210.5" font-size="13.5" font-weight="400" text-anchor="start" textLength="437.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58">3fa9b21  </tspan><tspan fill="#FF2E88">feat: </tspan><tspan fill="#F3E8EF">dev fullstack em estágio @ CWI Software</tspan></text></g>
+<circle cx="52" cy="172" r="7" fill="#100A16" stroke="#FFD38A" stroke-width="2.4" style="opacity:0;animation:on 0.2s linear 3.20s forwards"/>
+<circle cx="52" cy="172" r="7" fill="none" stroke="#FFD38A" class="pulse" style="animation-delay:3.50s"/>
+<g style="opacity:0;animation:on 0.3s linear 3.25s forwards"><text x="118.0" y="176.5" font-size="13.5" font-weight="400" text-anchor="start" textLength="575.1" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58">a17c0de  </tspan><tspan fill="#FFD38A">(HEAD → main) </tspan><tspan fill="#FF2E88">wip: </tspan><tspan fill="#F3E8EF">aprofundando Java + Spring Boot e APIs REST</tspan></text></g>
+<circle cx="82" cy="138" r="5" fill="#100A16" stroke="#B48CFF" stroke-width="2" stroke-dasharray="3 2.4" style="opacity:0;animation:on 0.3s linear 3.90s forwards"/>
+<g style="opacity:0;animation:on 0.3s linear 3.95s forwards"><text x="118.0" y="142.5" font-size="13.5" font-weight="400" text-anchor="start" textLength="623.7" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58">○ ○ ○ ○  </tspan><tspan fill="#B48CFF">feature/devops</tspan><tspan fill="#8A7590">   iniciando: integração, entrega contínua e automação</tspan></text></g>
+<circle cx="82" cy="104" r="5" fill="#100A16" stroke="#B48CFF" stroke-width="2" stroke-dasharray="3 2.4" style="opacity:0;animation:on 0.3s linear 4.25s forwards"/>
+<g style="opacity:0;animation:on 0.3s linear 4.30s forwards"><text x="118.0" y="108.5" font-size="13.5" font-weight="400" text-anchor="start" textLength="453.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#4E3F58">○ ○ ○ ○  </tspan><tspan fill="#B48CFF">feature/seguranca</tspan><tspan fill="#8A7590">   próximo foco de aprendizado</tspan></text></g>
+<g style="opacity:0;animation:on 0.01s linear 5.00s forwards">
+<g clip-path="url(#c4)"><text x="26.0" y="348.0" font-size="13" font-weight="400" text-anchor="start" textLength="156.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">dany@os</tspan><tspan fill="#8A7590">:~/carreira$ </tspan><tspan fill="#F3E8EF"></tspan></text></g>
+<rect x="26.0" y="336.3" width="7.8" height="15.2" fill="#FF2E88" style="opacity:0;animation:ty5 0.59s steps(20,end) 5.00s forwards,on .01s linear 5.00s forwards,off .01s linear 5.64s forwards"/>
+<rect x="182.0" y="336.3" width="7.8" height="15.2" fill="#FF2E88" style="opacity:0;animation:blink 1s steps(1) 5.64s infinite"/>
+</g>
+<rect x="1" y="35" width="898" height="336" fill="url(#sl6)" pointer-events="none"/>
+</svg>

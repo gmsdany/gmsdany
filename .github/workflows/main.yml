@@ -11,7 +11,7 @@ on:
   # run on every push on the master branch
   push:
     branches:
-    - master
+    - main
     
   
 
@@ -31,6 +31,8 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/snake-dany-dark.svg?color_snake=#FF2E88&color_dots=#1A1220,#4A1A3D,#8A1F5C,#D1246F,#FF7AB6&color_dot_border=#0D1117
+            dist/snake-dany-light.svg?color_snake=#FF2E88&color_dots=#F3E8EF,#FFC2DD,#FF7AB6,#FF2E88,#A3195F&color_dot_border=#FFFFFF
           
           
       # push the content of <build_dir> to a branch
