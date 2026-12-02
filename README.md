@@ -61,7 +61,7 @@ Acredito que a evolução na programação acontece com prática, curiosidade e 
 ## Projetos em destaque
 
 - **[Bot de Caronas](https://github.com/gmsdany/bot-transporte-escolar)** — bot de WhatsApp desenvolvido em Python para organizar o transporte escolar e facilitar a comunicação com o motorista.
-- **MIA** — sistema web voltado ao gerenciamento de pacientes e exames de mamografia, com integração de inteligência artificial.
+- **[MIA - Da Imagem ao Cuidado](https://github.com/gmsdany/MIA)** — sistema web voltado ao gerenciamento de pacientes e exames de mamografia, com integração de inteligência artificial.
 - **[PDI — Plano de Desenvolvimento Individual](https://gmsdany.github.io/dany-pdi/)** — espaço pessoal para acompanhar minha trajetória, metas, estudos e projetos.
 
 <br>
