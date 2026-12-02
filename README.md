@@ -5,7 +5,7 @@
    ██║  ██║██╔══██║██║╚██╗██║  ╚██╔╝     ██║   ██║╚════██║
    ██████╔╝██║  ██║██║ ╚████║   ██║      ╚██████╔╝███████║
    ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═══╝   ╚═╝       ╚═════╝ ╚══════╝
-   oi, curiosa(o)! se você abriu o código-fonte, já é das minhas. ♡
+   oi, curiosa(o)! se você abriu o código-fonte, já é das minhas. 
    os SVGs animados deste perfil são gerados por scripts/build_svgs.py
 -->
 
@@ -46,19 +46,8 @@ while (dany.isCurious()) {           // spoiler: sempre true
 }
 ```
 
-<br>
 
-<img src="assets/sections/03.svg" width="100%" alt="0x03 · git log" />
-
-<div align="center">
-
-<img src="assets/gitlog.svg" width="100%" alt="git log da trajetória: init curiosidade → Ciência da Computação na Doctum Caratinga → Crescer Level 2 na CWI → dev fullstack em estágio na CWI Software → (HEAD) aprofundando Java, Spring Boot e APIs REST. Branches futuras: feature/devops (iniciando) e feature/seguranca (próximo foco)." />
-
-</div>
-
-<br>
-
-<img src="assets/sections/04.svg" width="100%" alt="0x04 · hello --all" />
+<img src="assets/sections/04.svg" width="100%" alt="0x03 · hello --all" />
 
 <div align="center">
 
@@ -183,7 +172,7 @@ echo "Hello, World!"
 
 <br>
 
-<img src="assets/sections/05.svg" width="100%" alt="0x05 · ls ~/stack" />
+<img src="assets/sections/05.svg" width="100%" alt="0x04 · ls ~/stack" />
 
 <div align="center">
 
@@ -208,7 +197,7 @@ echo "Hello, World!"
 
 <br>
 
-<img src="assets/sections/06.svg" width="100%" alt="0x06 · ps aux | grep dany" />
+<img src="assets/sections/06.svg" width="100%" alt="0x04 · ps aux | grep dany" />
 
 <a href="https://github.com/gmsdany/bot-transporte-escolar"><img src="assets/projects/01-bot-transporte-escolar.svg" width="100%" alt="PID 01 · Bot de Caronas — bot de WhatsApp em Python para organizar o transporte escolar, registrar quem usa o ônibus e facilitar a comunicação com o motorista." /></a>
 <a href="https://github.com/gmsdany/MIA"><img src="assets/projects/02-mia.svg" width="100%" alt="PID 02 · MIA, Da Imagem ao Cuidado — sistema web de gerenciamento de pacientes e exames de mamografia, com integração de inteligência artificial." /></a>
