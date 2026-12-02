@@ -53,7 +53,6 @@ while (dany.isCurious()) {           // spoiler: sempre true
 
 <img src="assets/hello-world-lab.svg" width="100%" alt="Hello, World! Lab: um editor que digita e executa Hello, World! em Java, JavaScript, Python, C, TypeScript, C++, SQL, Spring Boot, Go, React, C#, Rust, Angular e Bash, um de cada vez, em loop." />
 
-<sub><code>1 frase</code> · <code>14 sintaxes</code> · <code>loop infinito</code> — porque todo mundo começa por um <code>Hello, World!</code> e eu não consegui escolher um só.</sub>
 
 </div>
 
