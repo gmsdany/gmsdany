@@ -1,10 +1,10 @@
-<div align="center">
+ <div align="center">
 
 # Danielly Gomes
 
-### 💻 Estudante de Ciência da Computação
+### 💻 Estudante de Ciência da Computação | Desenvolvedora em formação
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3000&pause=900&color=F72585&center=true&vCenter=true&width=560&lines=System.out.println(%22Hello%2C+World%21%22)%3B;console.log(%22Hello%2C+World%21%22)%3B;SELECT+nome+FROM+pessoas+WHERE+nome+%3D+%27Danielly%27%3B" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3000&pause=900&color=F72585&center=true&vCenter=true&width=560&lines=System.out.println(%22Hello%2C+World%21%22)%3B;console.log(%22Hello%2C+World%21%22)%3B;print(%22Hello%2C+World%21%22)%3B;SELECT+%27Hello%2C+World%21%27%3B" alt="Typing SVG" />
 
 </div>
 
@@ -12,55 +12,57 @@
 
 ## Sobre mim
 
-Estudante de Ciência da Computação na **Faculdades Doctum de Caratinga**, em formação em desenvolvimento web/mobile. Curiosa por tecnologia, design e como as duas coisas se encontram. Sempre estudando algo novo — hoje é Java e JavaScript, amanhã pode ser qualquer coisa. 🚀
+Sou estudante de **Ciência da Computação na Doctum Caratinga** e atualmente faço parte do **Crescer Level 2 da CWI**, onde continuo desenvolvendo minhas habilidades técnicas e profissionais.
 
-📍 Tarumirim, MG &nbsp;•&nbsp; 
+Tenho interesse em desenvolvimento de software, principalmente na área backend. Gosto de entender como as coisas funcionam, transformar ideias em projetos e aprender tecnologias novas.
+
+Acredito que a evolução na programação acontece com prática, curiosidade e dedicação. Estou sempre buscando novos desafios e oportunidades para aprender. 🚀
+
+📍 Tarumirim, MG | Brasil
 
 <br>
 
 ## No que estou focada agora
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Em desenvolvimento**
 
-**Alta prioridade**
-- Java — POO (encapsulamento, herança, interfaces)
-- JavaScript / Node.js
-- Comunicação para entrevistas técnicas
+- Java e Spring Boot — aprofundando conhecimentos em backend e construção de APIs REST.
+- DevOps — iniciando os estudos sobre integração, entrega contínua e automação.
+- Segurança — próximo foco de aprendizado.
 
-</td>
-<td width="50%" valign="top">
+**Prática e evolução**
 
-**Em andamento**
-- Estruturas de dados e algoritmos
-- Inglês técnico
-- Publicar mais projetos no GitHub
-
-</td>
-</tr>
-</table>
+- Desenvolvimento de projetos com frontend e backend.
+- Banco de dados e integração com aplicações.
+- Boas práticas de programação e organização de código.
+- Evolução técnica e preparação para oportunidades profissionais.
 
 <br>
 
-## Stack
+## Tecnologias
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="42" alt="java" title="Java"/>&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" height="42" alt="javascript" title="JavaScript"/>&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="42" alt="html5" title="HTML5"/>&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="42" alt="css3" title="CSS3"/>&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="42" alt="python" title="Python"/>&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="42" alt="git" title="Git"/>
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="42" alt="Java" title="Java"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="42" alt="Spring Boot" title="Spring Boot"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="42" alt="TypeScript" title="TypeScript"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" height="42" alt="Angular" title="Angular"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" height="42" alt="JavaScript" title="JavaScript"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="42" alt="Python" title="Python"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="42" alt="HTML5" title="HTML5"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="42" alt="CSS3" title="CSS3"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="42" alt="PostgreSQL" title="PostgreSQL"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="42" alt="Git" title="Git"/>
+
 </div>
 
 <br>
 
 ## Projetos em destaque
 
-- **[RotaApp](https://github.com/)** — app de transporte escolar (Python / React Native / Firebase)
-- **[Bot de Caronas](https://github.com/gmsdany/bot-transporte-escolar)** — bot de WhatsApp via Twilio pra organizar caronas e ônibus escolar
-- **[PDI — Plano de Desenvolvimento](https://gmsdany.github.io/dany-pdi/)** — meu site pessoal com metas, estudos e projetos
+- **[Bot de Caronas](https://github.com/gmsdany/bot-transporte-escolar)** — bot de WhatsApp desenvolvido em Python para organizar o transporte escolar e facilitar a comunicação com o motorista.
+- **MIA** — sistema web voltado ao gerenciamento de pacientes e exames de mamografia, com integração de inteligência artificial.
+- **[PDI — Plano de Desenvolvimento Individual](https://gmsdany.github.io/dany-pdi/)** — espaço pessoal para acompanhar minha trajetória, metas, estudos e projetos.
 
 <br>
 
@@ -68,7 +70,7 @@ Estudante de Ciência da Computação na **Faculdades Doctum de Caratinga**, em 
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/-Email-FF6B35?style=for-the-badge&logo=gmail&logoColor=white)](mailto:daniellycrgomes@gmail.com)
+[![Email](https://img.shields.io/badge/-Email-FF6B9A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:daniellycrgomes@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-F72585?style=for-the-badge&logo=linkedin&logoColor=white)](http://www.linkedin.com/in/danielly-gomes/)
 [![Instagram](https://img.shields.io/badge/-Instagram-FFB627?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gmsdany/)
 
