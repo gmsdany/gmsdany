@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="88" viewBox="0 0 440 88" role="img" aria-label="Email: daniellycrgomes@gmail.com">
+<title>Email: daniellycrgomes@gmail.com</title>
+<defs>
+</defs>
+<style>
+
+text{font-family:'JetBrains Mono','Fira Code','Cascadia Code','SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace;}
+@keyframes on{to{opacity:1}}
+@keyframes off{to{opacity:0}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.hide{opacity:0}
+
+
+</style>
+<rect x=".5" y=".5" width="439" height="87" rx="14" fill="#100A16" stroke="#2E1F38"/>
+<rect x="20" y="18" width="52" height="52" rx="13" fill="#FF7AB6" fill-opacity=".12" stroke="#FF7AB6" stroke-opacity=".25"/>
+<rect x="34" y="35.5" width="24" height="17" rx="3" fill="none" stroke="#FF7AB6" stroke-width="2.2"/><path d="M35 37l11 8.5 11-8.5" fill="none" stroke="#FF7AB6" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="92" y="41" font-size="20" font-weight="700" fill="#F3E8EF" style="font-family:Georgia,&quot;Times New Roman&quot;,serif">Email</text>
+<text x="92.0" y="63.0" font-size="12.5" font-weight="400" text-anchor="start" textLength="187.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8A7590">daniellycrgomes@gmail.com</tspan></text>
+<text x="416.0" y="50.0" font-size="16" font-weight="400" text-anchor="end" textLength="9.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">↗</tspan></text>
+</svg>
