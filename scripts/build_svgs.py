@@ -302,31 +302,25 @@ def build_neofetch() -> None:
           f'style="opacity:0;animation:scan 5.5s linear 3.2s infinite"/>')
 
     # ── informações ──
-    ix, iy, fs, lh = 478, 134, 13, 27
+    ix, iy, fs, lh = 478, 186, 13, 32
     info_t = 2.0
-    head = [("dany", PINK), ("@", DIM), ("cwi-software", LILAC)]
     lines = [
         ("nome", [("Danielly Gomes", TEXT), (" (Dany)", PINK2)]),
         ("os", [("DanyOS 2026 · build em formação", TEXT)]),
-        ("uni", [("Ciência da Computação @ Doctum Caratinga", TEXT)]),
         ("work", [("Dev Fullstack (estágio) @ CWI Software", TEXT)]),
         ("trilha", [("Crescer Level 2 · CWI", TEXT)]),
         ("backend", [("Java · Spring Boot · SQL", TEXT)]),
-        ("web", [("TypeScript · JavaScript · Angular · React", TEXT)]),
+        ("web", [("TypeScript · JavaScript · Angular", TEXT)]),
         ("também", [("Python · HTML · CSS · Git", TEXT)]),
         ("foco", [("backend + APIs REST", TEXT)]),
-        ("próximo", [("DevOps → Segurança", TEXT)]),
-        ("local", [("Tarumirim, MG · Brasil", TEXT)]),
         ("shell", [("curiosidade --aprender --construir", GOLD)]),
     ]
-    s.add(f'<g style="{appear(info_t)}">' + s.text(ix, iy, head, 16, weight=700) + "</g>")
-    s.add(f'<g style="{appear(info_t + .08)}">' + s.text(ix, iy + 14, [("─" * 20, DIMMER)], 13) + "</g>")
     for i, (k, v) in enumerate(lines):
-        y = iy + 42 + i * lh
+        y = iy + i * lh
         segs = [(f"{k:<9}", PINK2)] + v
         s.add(f'<g style="{appear(info_t + 0.2 + i * 0.11)}">' + s.text(ix, y, segs, fs) + "</g>")
     # blocos de cor
-    by = iy + 42 + len(lines) * lh + 4
+    by = iy + len(lines) * lh - 6
     palette = [BG, "#2A1533", "#5B1D4A", "#A3195F", PINK, PINK2, BLUSH, LILAC]
     for i, c in enumerate(palette):
         s.add(f'<rect x="{ix + i * 34}" y="{by}" width="30" height="16" rx="3" fill="{c}" stroke="{BORDER}" '
@@ -486,9 +480,9 @@ LANGS = [
 
 
 def build_hello() -> None:
-    W, H = 900, 500
+    W, H = 900, 460
     s = SVG(W, H, "Hello, World! Lab — o mesmo Hello, World! executado em 14 linguagens")
-    window(s, 0, 0, W, H, "~/hello-world-lab — polyglot runtime")
+    window(s, 0, 0, W, H, "~/lab — hello --all")
     n = len(LANGS)
     slot = 3.6
     T = n * slot
@@ -536,57 +530,36 @@ def build_hello() -> None:
                   f'style="opacity:0;animation:{ck} {delay}"/>')
         return a + dur
 
-    # ── sidebar ──
-    sx, sw = 1, 214
-    s.add(f'<rect x="{sx}" y="35" width="{sw}" height="{H - 36}" fill="{PANEL2}" opacity=".55"/>')
-    s.add(f'<line x1="{sx + sw}" y1="35" x2="{sx + sw}" y2="{H - 1}" stroke="{BORDER}"/>')
-    s.add(s.text(20, 62, [("EXPLORER", DIM), ("  lab/", PINK2)], 11, weight=700))
-    for i, (fname, lname, col, _, _) in enumerate(LANGS):
-        y = 90 + i * 28
-        s.add(f'<rect x="8" y="{y - 17}" width="{sw - 14}" height="25" rx="6" fill="{PINK}" fill-opacity=".14" '
-              f'stroke="{PINK}" stroke-opacity=".55" style="{vstyle(i, 0)}"/>')
-        s.add(f'<circle cx="24" cy="{y - 4.5}" r="4" fill="{col}"/>')
-        shown = fname if len(fname) <= 20 else fname[:19] + "…"
-        s.add(s.text(36, y, [(shown, TEXT)], 12))
-    # ── área principal ──
-    ex = sw + 22
-    s.add(f'<rect x="{sw + 1}" y="35" width="{W - sw - 2}" height="32" fill="{PANEL2}" opacity=".4"/>')
-    s.add(f'<line x1="{sw + 1}" y1="67.5" x2="{W - 1}" y2="67.5" stroke="{BORDER}"/>')
-    # dots de progresso (canto direito)
-    for i in range(n):
-        cx = W - 26 - (n - 1 - i) * 13
-        s.add(f'<circle cx="{cx}" cy="51" r="3.6" fill="{DIMMER}"/>')
-        s.add(f'<circle cx="{cx}" cy="51" r="3.6" fill="{PINK}" style="{vstyle(i, 0)}"/>')
+    # ── cabeçalho: só o nome da linguagem ──
+    hx = 40
+    s.add(f'<line x1="1" y1="116.5" x2="{W - 1}" y2="116.5" stroke="{BORDER}"/>')
+    for i in range(n):  # dots de progresso (canto direito)
+        cx = W - 30 - (n - 1 - i) * 13
+        s.add(f'<circle cx="{cx}" cy="83" r="3.6" fill="{DIMMER}"/>')
+        s.add(f'<circle cx="{cx}" cy="83" r="3.6" fill="{PINK}" style="{vstyle(i, 0)}"/>')
     term_y = 318
-    s.add(f'<line x1="{sw + 1}" y1="{term_y}" x2="{W - 1}" y2="{term_y}" stroke="{BORDER}"/>')
-    s.add(f'<rect x="{sw + 1}" y="{term_y + .5}" width="{W - sw - 2}" height="{H - term_y - 1.5}" fill="{TERM_BG}"/>')
-    s.add(s.text(ex, term_y + 24, [("TERMINAL", DIM), ("   ·   ", DIMMER), ("output", DIMMER)], 11, weight=700))
+    s.add(f'<line x1="1" y1="{term_y}" x2="{W - 1}" y2="{term_y}" stroke="{BORDER}"/>')
+    s.add(f'<path d="M1 {term_y + .5}H{W - 1}V{H - 14}a13 13 0 0 1 -13 13H14a13 13 0 0 1 -13 -13z" fill="{TERM_BG}"/>')
     s.defs.append('<filter id="hg" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="5" result="b"/>'
                   '<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>')
 
     for i, (fname, lname, col, code, cmd) in enumerate(LANGS):
         s.add(f'<g style="{vstyle(i, 0)}">')
-        # aba do arquivo
-        tw = (len(fname) + 4) * CW * 12.5 + 16
-        s.add(f'<rect x="{sw + 1}" y="35" width="{tw:.0f}" height="33" fill="{PANEL}"/>')
-        s.add(f'<rect x="{sw + 1}" y="35" width="{tw:.0f}" height="2" fill="{col}"/>')
-        s.add(f'<circle cx="{ex}" cy="51" r="4" fill="{col}"/>')
-        s.add(s.text(ex + 12, 55.5, [(fname, TEXT), ("  ×", DIM)], 12.5))
-        s.add(s.text(W - 26 - n * 13 - 8, 55.5, [(f"{lname} ", col), (f"{i + 1:02d}/{n}", DIM)], 12, anchor="end"))
-        # código
-        fs, lh, cy = 14, 25, 102
+        s.add(f'<circle cx="{hx + 8}" cy="83" r="7" fill="{col}"/>')
+        s.add(s.text(hx + 26, 93, [(lname, col)], 28, weight=800))
+        s.add(s.text(W - 30 - n * 13 - 6, 87.5, [(f"{i + 1:02d}/{n}", DIM)], 12, anchor="end"))
+        # código, sem editor em volta
+        fs, lh, cy = 14, 25, 152
         a = 0.25
         for j, line in enumerate(code):
-            y = cy + j * lh
-            s.add(s.text(ex, y, [(f"{j + 1:>2}", DIMMER)], fs))
-            a = loop_typed(i, ex + 34, y, line, fs, a, cps=70) + 0.03
+            a = loop_typed(i, hx, cy + j * lh, line, fs, a, cps=70) + 0.03
         # terminal
         a += 0.15
-        ty = term_y + 56
-        a = loop_typed(i, ex, ty, [("dany@lab", PINK2), (":~$ ", DIM), (cmd, TEXT)], 13, a, cps=55) + 0.25
+        ty = term_y + 40
+        a = loop_typed(i, hx, ty, [("dany@lab", PINK2), (":~$ ", DIM), (cmd, TEXT)], 13, a, cps=55) + 0.25
         s.add(f'<g style="{vstyle(i, a)}">')
-        s.add(f'<g filter="url(#hg)">{s.text(ex, ty + 50, [("Hello, World!", PINK)], 26, weight=800)}</g>')
-        s.add(s.text(ex + 13 * CW * 26 + 18, ty + 46, [("✓ exit 0", MINT), (f"  ·  {lname.lower()}", DIM)], 12.5))
+        s.add(f'<g filter="url(#hg)">{s.text(hx, ty + 50, [("Hello, World!", PINK)], 26, weight=800)}</g>')
+        s.add(s.text(hx + 13 * CW * 26 + 18, ty + 46, [("✓ exit 0", MINT)], 12.5))
         s.add("</g>")
         s.add("</g>")
     s.add(s.text(W - 22, H - 18, [("mesma frase · ", DIMMER), (f"{n} sintaxes", PINK2), (" · zero bugs (hoje)", DIMMER)], 11.5,

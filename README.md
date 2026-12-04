@@ -14,7 +14,7 @@ se veio olhar o codigo, ja podemos nos considerar amgs, somos dois curiosos!
 
 <div align="center">
 
-<img src="assets/neofetch.svg" width="100%" alt="neofetch da Dany: retrato em ASCII ao lado das informações do sistema — Ciência da Computação na Doctum Caratinga, dev fullstack em estágio na CWI Software, Tarumirim, MG." />
+<img src="assets/neofetch.svg" width="100%" alt="neofetch da Dany: retrato em ASCII ao lado das informações do sistema — dev fullstack em estágio na CWI Software, com foco em backend e APIs REST." />
 
 </div>
 
@@ -43,7 +43,7 @@ while (dany.isCurious()) {           // spoiler: sempre true
 
 <div align="center">
 
-<img src="assets/hello-world-lab.svg" width="100%" alt="Hello World em várias linguagens de programação" />
+<img src="assets/hello-world-lab.svg" width="100%" alt="Hello, World! em várias linguagens, com a saída no terminal" />
 
 </div>
 
