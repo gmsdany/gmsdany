@@ -22,16 +22,16 @@ Gosto de entender **como as coisas funcionam por dentro**, de transformar ideias
 
 Acredito que evolução em programação vem de **prática, curiosidade e dedicação**. Por isso meu dia a dia roda mais ou menos assim:
 
-<br clear="left">
-
 ```java
-while (dany.isCurious()) {           // spoiler: sempre true
+while (dany.isCurious()) {  // spoiler: sempre true
     praticar("projetos com frontend e backend");
     integrar("bancos de dados com aplicações");
     refatorar("boas práticas e organização de código");
     evoluir("técnica e profissionalmente");
 }
 ```
+
+<br clear="left">
 
 <br>
 
