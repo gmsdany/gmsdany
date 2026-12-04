@@ -12,7 +12,7 @@ se veio olhar o codigo, ja podemos nos considerar amgs, somos dois curiosos!
 
 ### `01 / whoami`
 
-<img src="assets/neofetch.svg" align="left" width="42%" alt="Retrato da Dany em ASCII" />
+<img src="assets/neofetch.svg" align="left" width="42%" alt="Retrato da Dany em ASCII, com o efeito de terminal" />
 
 **Oi, eu sou a Dany** — Danielly Gomes no crachá.
 

@@ -265,20 +265,49 @@ text{transform-box:fill-box;transform-origin:center}
     write("boot.svg", s.render(css))
 
 
-# ════════════════════════════ 2. RETRATO (whoami) ════════════════════════════
+# ════════════════════════════ 2. NEOFETCH ════════════════════════════
 def build_neofetch() -> None:
-    """Retrato em ASCII, simples: uma cor só, sem animação.
-    O texto fica no README, ao lado da imagem."""
     art = (ASSETS / "portrait.txt").read_text(encoding="utf-8").rstrip("\n").split("\n")
-    pfs, plh, pad = 6.9, 8.0, 22
-    W = int(max(len(r) for r in art) * CW * pfs + 2 * pad)
-    H = int(len(art) * plh + 2 * pad)
-    s = SVG(W, H, "Retrato da Dany em ASCII")
-    s.add(f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="14" fill="{PANEL}" stroke="{BORDER}"/>')
+    pfs, plh = 6.9, 8.0
+    W = int(26 + max(len(r) for r in art) * CW * pfs + 26)
+    H = int(78 + len(art) * plh + 34)
+    s = SVG(W, H, "neofetch: retrato ASCII da Dany e informações do sistema")
+    window(s, 0, 0, W, H, "dany@os: ~ — neofetch")
+    s.typed(26, 62, [("dany@os", PINK2), (":~$ ", DIM), ("neofetch --ascii=self --decode", TEXT)], 13, 0.3)
+
+    s.defs.append(f'<linearGradient id="pg" gradientUnits="userSpaceOnUse" x1="0" y1="80" x2="0" y2="{H - 30}">'
+                  f'<stop offset="0" stop-color="{BLUSH}"/><stop offset=".45" stop-color="{PINK2}"/>'
+                  f'<stop offset=".8" stop-color="{PINK}"/><stop offset="1" stop-color="{LILAC}"/></linearGradient>')
+    rnd = random.Random(7)
+    glyphs = "01010110<>/{}[]#*"
+    x0, y0, t0 = 26, 86, 1.0
+    s.add('<g class="portrait">')
     for i, row in enumerate(art):
-        if row.strip():
-            s.add(s.text(pad, pad + 6 + i * plh, [(row, PINK2)], pfs))
-    write("neofetch.svg", s.render())
+        if not row.strip():
+            continue
+        y = y0 + i * plh
+        t = t0 + i * 0.028
+        scr = "".join(c if c == " " else rnd.choice(glyphs) for c in row)
+        s.add(f'<g style="opacity:0;animation:on .01s {t:.2f}s forwards,off .01s {t + 0.32:.2f}s forwards">'
+              + s.text(x0, y, [(scr, LILAC)], pfs) + "</g>")
+        band = " class=\"gb\"" if 27 <= i <= 30 else ""
+        s.add(f'<g{band}><g style="{appear(t + 0.32)}">'
+              + s.text(x0, y, [(row, "url(#pg)")], pfs) + "</g></g>")
+    s.add("</g>")
+    # scanline que varre o retrato para sempre
+    ph = len(art) * plh
+    s.defs.append(f'<linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{PINK}" stop-opacity="0"/>'
+                  f'<stop offset=".9" stop-color="{PINK}" stop-opacity=".22"/><stop offset="1" stop-color="{BLUSH}" stop-opacity=".7"/></linearGradient>')
+    s.add(f'<rect x="{x0 - 6}" y="{y0 - 40}" width="{len(max(art, key=len)) * CW * pfs + 12:.0f}" height="34" fill="url(#scan)" '
+          f'style="opacity:0;animation:scan 5.5s linear 3.2s infinite"/>')
+
+    scanlines(s, 1, 35, W - 2, H - 36)
+    css = f"""
+@keyframes scan{{0%{{opacity:0;transform:translateY(0)}}4%{{opacity:1}}70%{{opacity:1;transform:translateY({ph + 34:.0f}px)}}71%,100%{{opacity:0;transform:translateY({ph + 34:.0f}px)}}}}
+.gb{{animation:gb 6.5s steps(1) 4s infinite}}
+@keyframes gb{{0%,90%,100%{{transform:none}}91%{{transform:translateX(7px)}}93%{{transform:translateX(-5px)}}95%{{transform:translateX(3px)}}}}
+"""
+    write("neofetch.svg", s.render(css))
 
 
 # ════════════════════════════ 3. GIT LOG (trajetória) ════════════════════════════
