@@ -186,7 +186,7 @@ echo "Hello, World!"
 
 <div align="center">
 
-<a href="https://github.com/gmsdany"><img src="assets/contacts/github.svg" width="49%" alt="GitHub @gmsdany" /></a>
+<a href="https://pdi-portfolio.vercel.app"><img src="assets/contacts/portfolio.svg" width="49%" alt="Portfólio pdi-portfolio.vercel.app" /></a>
 <a href="https://www.linkedin.com/in/danielly-gomes/"><img src="assets/contacts/linkedin.svg" width="49%" alt="LinkedIn in/danielly-gomes" /></a>
 <a href="https://www.instagram.com/gmsdany/"><img src="assets/contacts/instagram.svg" width="49%" alt="Instagram @gmsdany" /></a>
 <a href="mailto:daniellycrgomes@gmail.com"><img src="assets/contacts/email.svg" width="49%" alt="Email daniellycrgomes@gmail.com" /></a>

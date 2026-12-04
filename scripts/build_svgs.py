@@ -629,6 +629,11 @@ def _icon(kind: str, cx: float, cy: float, col: str) -> str:
     if kind == "linkedin":
         return (f'<text x="{cx}" y="{cy + 7}" font-size="21" font-weight="800" text-anchor="middle" '
                 f'fill="{col}" style="font-family:Arial,Helvetica,sans-serif">in</text>')
+    if kind == "portfolio":  # globo
+        return (f'<circle cx="{cx}" cy="{cy}" r="11" fill="none" stroke="{col}" stroke-width="2.2"/>'
+                f'<ellipse cx="{cx}" cy="{cy}" rx="4.8" ry="11" fill="none" stroke="{col}" stroke-width="2"/>'
+                f'<path d="M{cx - 11} {cy}h22M{cx - 9.5} {cy - 5.5}h19M{cx - 9.5} {cy + 5.5}h19" '
+                f'fill="none" stroke="{col}" stroke-width="1.8"/>')
     if kind == "instagram":
         return (f'<rect x="{cx - 11}" y="{cy - 11}" width="22" height="22" rx="6.5" fill="none" stroke="{col}" stroke-width="2.2"/>'
                 f'<circle cx="{cx}" cy="{cy}" r="5" fill="none" stroke="{col}" stroke-width="2.2"/>'
@@ -639,7 +644,7 @@ def _icon(kind: str, cx: float, cy: float, col: str) -> str:
 
 
 CONTACTS = [
-    ("github", "GitHub", "@gmsdany", BLUSH),
+    ("portfolio", "Portfólio", "pdi-portfolio.vercel.app", BLUSH),
     ("linkedin", "LinkedIn", "in/danielly-gomes", LILAC),
     ("instagram", "Instagram", "@gmsdany", PINK),
     ("email", "Email", "daniellycrgomes@gmail.com", PINK2),
