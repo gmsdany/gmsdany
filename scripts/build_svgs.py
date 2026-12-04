@@ -652,17 +652,15 @@ CONTACTS = [
 
 
 def build_contacts() -> None:
+    # pílulas pequenas, quatro numa linha só, pra não roubar a cena dos projetos
     for kind, name, handle, col in CONTACTS:
-        W, H = 440, 88
+        W, H = 200, 44
+        cx, cy = 26, H / 2
         s = SVG(W, H, f"{name}: {handle}")
-        s.add(f'<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="14" fill="{PANEL}" stroke="{BORDER}"/>')
-        s.add(f'<rect x="20" y="18" width="52" height="52" rx="13" fill="{col}" fill-opacity=".12" '
-              f'stroke="{col}" stroke-opacity=".25"/>')
-        s.add(_icon(kind, 46, 44, col))
-        s.add(f'<text x="92" y="41" font-size="20" font-weight="700" fill="{TEXT}" '
-              f'style="font-family:Georgia,&quot;Times New Roman&quot;,serif">{esc(name)}</text>')
-        s.add(s.text(92, 63, [(handle, DIM)], 12.5))
-        s.add(s.text(W - 24, 50, [("↗", col)], 16, anchor="end"))
+        s.add(f'<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="22" fill="{PANEL}" stroke="{BORDER}"/>')
+        s.add(f'<g transform="translate({cx} {cy}) scale(.68) translate({-cx} {-cy})">{_icon(kind, cx, cy, col)}</g>')
+        s.add(s.text(46, cy + 4.8, [(name, TEXT)], 13.5, weight=600))
+        s.add(s.text(W - 18, cy + 4.5, [("↗", col)], 12.5, anchor="end"))
         write(f"contacts/{kind}.svg", s.render())
 
 
