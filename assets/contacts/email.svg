@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="200" height="44" viewBox="0 0 200 44" role="img" aria-label="Email: daniellycrgomes@gmail.com">
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="60" viewBox="0 0 340 60" role="img" aria-label="Email: daniellycrgomes@gmail.com">
 <title>Email: daniellycrgomes@gmail.com</title>
 <defs>
 </defs>
@@ -12,8 +12,9 @@ text{font-family:'JetBrains Mono','Fira Code','Cascadia Code','SF Mono',Menlo,Co
 
 
 </style>
-<rect x=".5" y=".5" width="199" height="43" rx="22" fill="#100A16" stroke="#2E1F38"/>
-<g transform="translate(26 22.0) scale(.68) translate(-26 -22.0)"><rect x="14" y="13.5" width="24" height="17" rx="3" fill="none" stroke="#FF7AB6" stroke-width="2.2"/><path d="M15 15.0l11 8.5 11-8.5" fill="none" stroke="#FF7AB6" stroke-width="2.2" stroke-linejoin="round"/></g>
-<text x="46.0" y="26.8" font-size="13.5" font-weight="600" text-anchor="start" textLength="40.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">Email</tspan></text>
-<text x="182.0" y="26.5" font-size="12.5" font-weight="400" text-anchor="end" textLength="7.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">↗</tspan></text>
+<rect x=".5" y=".5" width="339" height="59" rx="14" fill="#100A16" stroke="#2E1F38"/>
+<g transform="translate(32 30.0) scale(.82) translate(-32 -30.0)"><rect x="20" y="21.5" width="24" height="17" rx="3" fill="none" stroke="#FF7AB6" stroke-width="2.2"/><path d="M21 23.0l11 8.5 11-8.5" fill="none" stroke="#FF7AB6" stroke-width="2.2" stroke-linejoin="round"/></g>
+<text x="60.0" y="26.0" font-size="15" font-weight="700" text-anchor="start" textLength="45.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F3E8EF">Email</tspan></text>
+<text x="60.0" y="44.0" font-size="11.5" font-weight="400" text-anchor="start" textLength="172.5" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8A7590">daniellycrgomes@gmail.com</tspan></text>
+<text x="320.0" y="35.0" font-size="14" font-weight="400" text-anchor="end" textLength="8.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#FF7AB6">↗</tspan></text>
 </svg>

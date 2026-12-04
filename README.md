@@ -186,10 +186,10 @@ echo "Hello, World!"
 
 <div align="center">
 
-<a href="https://pdi-portfolio.vercel.app"><img src="assets/contacts/portfolio.svg" width="24%" alt="Portfólio pdi-portfolio.vercel.app" /></a>
-<a href="https://www.linkedin.com/in/danielly-gomes/"><img src="assets/contacts/linkedin.svg" width="24%" alt="LinkedIn in/danielly-gomes" /></a>
-<a href="https://www.instagram.com/gmsdany/"><img src="assets/contacts/instagram.svg" width="24%" alt="Instagram @gmsdany" /></a>
-<a href="mailto:daniellycrgomes@gmail.com"><img src="assets/contacts/email.svg" width="24%" alt="Email daniellycrgomes@gmail.com" /></a>
+<a href="https://pdi-portfolio.vercel.app"><img src="assets/contacts/portfolio.svg" width="40%" alt="Portfólio pdi-portfolio.vercel.app" /></a>
+<a href="https://www.linkedin.com/in/danielly-gomes/"><img src="assets/contacts/linkedin.svg" width="40%" alt="LinkedIn in/danielly-gomes" /></a>
+<a href="https://www.instagram.com/gmsdany/"><img src="assets/contacts/instagram.svg" width="40%" alt="Instagram @gmsdany" /></a>
+<a href="mailto:daniellycrgomes@gmail.com"><img src="assets/contacts/email.svg" width="40%" alt="Email daniellycrgomes@gmail.com" /></a>
 
 <br><br><br>
 

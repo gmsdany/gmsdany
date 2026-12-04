@@ -652,15 +652,16 @@ CONTACTS = [
 
 
 def build_contacts() -> None:
-    # pílulas pequenas, quatro numa linha só, pra não roubar a cena dos projetos
+    # cards médios, dois por linha: visíveis, mas sem roubar a cena dos projetos
     for kind, name, handle, col in CONTACTS:
-        W, H = 200, 44
-        cx, cy = 26, H / 2
+        W, H = 340, 60
+        cx, cy = 32, H / 2
         s = SVG(W, H, f"{name}: {handle}")
-        s.add(f'<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="22" fill="{PANEL}" stroke="{BORDER}"/>')
-        s.add(f'<g transform="translate({cx} {cy}) scale(.68) translate({-cx} {-cy})">{_icon(kind, cx, cy, col)}</g>')
-        s.add(s.text(46, cy + 4.8, [(name, TEXT)], 13.5, weight=600))
-        s.add(s.text(W - 18, cy + 4.5, [("↗", col)], 12.5, anchor="end"))
+        s.add(f'<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="14" fill="{PANEL}" stroke="{BORDER}"/>')
+        s.add(f'<g transform="translate({cx} {cy}) scale(.82) translate({-cx} {-cy})">{_icon(kind, cx, cy, col)}</g>')
+        s.add(s.text(60, 26, [(name, TEXT)], 15, weight=700))
+        s.add(s.text(60, 44, [(handle, DIM)], 11.5))
+        s.add(s.text(W - 20, cy + 5, [("↗", col)], 14, anchor="end"))
         write(f"contacts/{kind}.svg", s.render())
 
 
