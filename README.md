@@ -22,7 +22,7 @@ se veio olhar o codigo, ja podemos nos considerar amgs, somos dois curiosos!
 
 > **Oi, eu sou a Dany** — Danielly Gomes no crachá.
 >
-> Sou estudante de **Ciência da Computação na Doctum Caratinga** e **desenvolvedora fullstack em estágio na CWI Software**, onde passei pelo **Crescer Level 2**. Tenho um carinho especial pelo **backend**, mas gosto de circular pelo stack inteiro: do banco de dados até a tela.
+> Sou estudante de **Ciência da Computação** e **desenvolvedora fullstack em estágio na CWI Software**, onde passei pelo **Crescer Level 2**. Tenho um carinho especial pelo **backend**, mas gosto de circular pelo stack inteiro: do banco de dados até a tela.
 >
 > Gosto de entender **como as coisas funcionam por dentro**, de transformar ideias em projetos e de aprender tecnologias novas. Ainda estou em formação — e esse é justamente o melhor momento: cada projeto é uma desculpa para aprender algo que eu ainda não sabia.
 >
