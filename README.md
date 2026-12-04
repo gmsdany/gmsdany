@@ -1,6 +1,5 @@
 <!--
-  DANY/OS
-  curiosidade.exe nunca para de executar
+se veio olhar o codigo, ja podemos nos considerar amgs, somos dois curiosos!
 -->
 
 <div align="center">
