@@ -12,21 +12,17 @@ se veio olhar o codigo, ja podemos nos considerar amgs, somos dois curiosos!
 
 ### `01 / whoami`
 
-<div align="center">
+<img src="assets/neofetch.svg" align="left" width="42%" alt="Retrato da Dany em ASCII" />
 
-<img src="assets/neofetch.svg" width="100%" alt="neofetch da Dany: retrato em ASCII ao lado das informações do sistema — dev fullstack em estágio na CWI Software, com foco em backend e APIs REST." />
+**Oi, eu sou a Dany** — Danielly Gomes no crachá.
 
-</div>
+Sou estudante de **Ciência da Computação** e **desenvolvedora fullstack em estágio na CWI Software**, onde passei pelo **Crescer Level 2**. Tenho um carinho especial pelo **backend**, mas gosto de circular pelo stack inteiro: do banco de dados até a tela.
 
-<br>
+Gosto de entender **como as coisas funcionam por dentro**, de transformar ideias em projetos e de aprender tecnologias novas. Ainda estou em formação — e esse é justamente o melhor momento: cada projeto é uma desculpa para aprender algo que eu ainda não sabia.
 
-> **Oi, eu sou a Dany** — Danielly Gomes no crachá.
->
-> Sou estudante de **Ciência da Computação** e **desenvolvedora fullstack em estágio na CWI Software**, onde passei pelo **Crescer Level 2**. Tenho um carinho especial pelo **backend**, mas gosto de circular pelo stack inteiro: do banco de dados até a tela.
->
-> Gosto de entender **como as coisas funcionam por dentro**, de transformar ideias em projetos e de aprender tecnologias novas. Ainda estou em formação — e esse é justamente o melhor momento: cada projeto é uma desculpa para aprender algo que eu ainda não sabia.
->
-> Acredito que evolução em programação vem de **prática, curiosidade e dedicação**. Por isso meu dia a dia roda mais ou menos assim:
+Acredito que evolução em programação vem de **prática, curiosidade e dedicação**. Por isso meu dia a dia roda mais ou menos assim:
+
+<br clear="left">
 
 ```java
 while (dany.isCurious()) {           // spoiler: sempre true
