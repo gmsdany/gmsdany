@@ -178,7 +178,6 @@ echo "Hello, World!"
 
 <a href="https://github.com/gmsdany/bot-transporte-escolar"><img src="assets/projects/01-bot-transporte-escolar.svg" width="100%" alt="Bot de Caronas — bot de WhatsApp em Python que organiza o transporte escolar e a comunicação com o motorista." /></a>
 <a href="https://github.com/gmsdany/MIA"><img src="assets/projects/02-mia.svg" width="100%" alt="MIA, Da Imagem ao Cuidado — sistema web de pacientes e exames de mamografia, com integração de inteligência artificial." /></a>
-<a href="https://gmsdany.github.io/dany-pdi/"><img src="assets/projects/03-dany-pdi.svg" width="100%" alt="PDI, Plano de Desenvolvimento Individual — meu espaço pessoal para acompanhar trajetória, metas, estudos e projetos." /></a>
 
 </div>
 
